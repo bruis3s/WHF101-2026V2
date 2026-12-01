@@ -55,15 +55,41 @@ export function MenuToggle() {
   }, []);
 
   useEffect(() => {
+    let cancelled = false;
+
     const updateDimensions = () => {
       const btn = menuButtonRef.current;
       const list = listRef.current;
-      if (!btn || !list) return;
+      if (!btn || !list || cancelled) return;
 
-      const btnW = btn.offsetWidth;
-      const btnH = btn.offsetHeight;
-      const listW = list.scrollWidth;
-      const listH = list.scrollHeight;
+      const desktopButtons = [
+        btn,
+        ...Array.from(
+          list.querySelectorAll<HTMLElement>('.navItemWrapper:not(.mobileOnly) > .navButton')
+        ),
+      ];
+
+      if (isMobile) {
+        for (const el of desktopButtons) {
+          el.style.width = '';
+        }
+      } else {
+        // Snap each desktop button to an integer px width so Chrome never rounds adjacent 2px gaps to 1px or 3px
+        for (const el of desktopButtons) {
+          el.style.width = '';
+        }
+        const widths = desktopButtons.map((el) => Math.ceil(el.getBoundingClientRect().width));
+        desktopButtons.forEach((el, i) => {
+          el.style.width = `${widths[i]}px`;
+        });
+      }
+
+      const btnRect = btn.getBoundingClientRect();
+      const listRect = list.getBoundingClientRect();
+      const btnW = Math.ceil(btnRect.width);
+      const btnH = Math.ceil(btnRect.height);
+      const listW = Math.ceil(listRect.width);
+      const listH = Math.ceil(listRect.height);
 
       setDimensions({
         buttonWidth: btnW,
@@ -74,13 +100,14 @@ export function MenuToggle() {
     };
 
     updateDimensions();
+    document.fonts?.ready.then(updateDimensions);
+    window.addEventListener('resize', updateDimensions);
 
-    const ro = new ResizeObserver(updateDimensions);
-    if (menuButtonRef.current) ro.observe(menuButtonRef.current);
-    if (listRef.current) ro.observe(listRef.current);
-
-    return () => ro.disconnect();
-  }, [isHome, werksOpen, isMobile]);
+    return () => {
+      cancelled = true;
+      window.removeEventListener('resize', updateDimensions);
+    };
+  }, [isHome, werksOpen, isMobile, menuOpen]);
 
   const handleLinkClick = () => {
     setMenuOpen(false);

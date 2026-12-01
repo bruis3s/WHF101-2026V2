@@ -37,7 +37,6 @@ const CATEGORIES = ['All', 'Architecture', 'Interior', 'Installation'];
 
 const THUMBNAILS: Record<string, string> = {
   '180spm-aeon-bsd': '/images/thumbnails/list/180spm-aeon-bsd.webp',
-  'apple-condovilla': '/images/thumbnails/list/apple-condovilla.webp',
   'besarati-kynd-office': '/images/thumbnails/list/besarati-kynd-office.webp',
   'better-goods': '/images/thumbnails/list/better-goods.webp',
   'brightspot-agora-2025': '/images/thumbnails/list/brightspot-agora-2025.webp',
@@ -90,7 +89,6 @@ const HOVER_SPECS: Record<string, HoverSpec> = {
   'sonaa-cafe': { width: 300, x: -358.5, y: -128.47 },
   'toko-misteri': { width: 400, x: 73.55, y: -92.74 },
   'zodiac': { width: 500, x: 73.55, y: -92.74 },
-  'apple-condovilla': { width: 500, x: 167.88, y: 6.72 },
   'rd-apartment': { width: 500, x: 167.88, y: 6.72 },
   'better-goods': { width: 300, x: 73.55, y: -92.74 },
   'sideroom': { width: 400, x: -257.24, y: -312.15 },

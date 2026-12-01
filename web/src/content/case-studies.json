@@ -2780,225 +2780,6 @@
     ]
   },
   {
-    "slug": "apple-condovilla",
-    "code": "HAF_211",
-    "title": "Apple Condovilla",
-    "subtitle": "Apple Condovilla by HAF WERKS",
-    "projectType": "Interior",
-    "category": "Interior",
-    "year": "Finished, 2024",
-    "location": "Jakarta",
-    "status": "Completed",
-    "coverImageUrl": "/images/projects/apple-condovilla/01.webp",
-    "specs": [
-      {
-        "label": "Project",
-        "value": "Apple Condovilla"
-      },
-      {
-        "label": "Type",
-        "value": "Interior"
-      },
-      {
-        "label": "Location",
-        "value": "Jakarta"
-      },
-      {
-        "label": "Status",
-        "value": "Finished, 2024"
-      }
-    ],
-    "layoutRows": [
-      {
-        "id": "row-hero",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "0px",
-        "justifyContent": "flex-end",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/01.webp",
-            "widthPercent": 60,
-            "fit": "cover",
-            "priority": true,
-            "aspectRatio": "16 / 9"
-          }
-        ],
-        "verticalAlign": "flex-start"
-      },
-      {
-        "id": "row-01",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/02.webp",
-            "widthPercent": 45,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-end"
-          },
-          {
-            "image": "/images/projects/apple-condovilla/03.webp",
-            "widthPercent": 50,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-02",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/04.webp",
-            "widthPercent": 45,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-end"
-          },
-          {
-            "image": "/images/projects/apple-condovilla/05.webp",
-            "widthPercent": 50,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-03",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/06.webp",
-            "widthPercent": 50,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-end"
-          },
-          {
-            "image": "/images/projects/apple-condovilla/07.webp",
-            "widthPercent": 45,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-04",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "0px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/08.webp",
-            "widthPercent": 30,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-05",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "0px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/09.webp",
-            "widthPercent": 30,
-            "fit": "cover",
-            "aspectRatio": "1 / 1",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-06",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "flex-end",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/10.webp",
-            "widthPercent": 35,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-start"
-          },
-          {
-            "image": "/images/projects/apple-condovilla/11.webp",
-            "widthPercent": 35,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-07",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/12.webp",
-            "widthPercent": 35,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-start"
-          },
-          {
-            "image": "/images/projects/apple-condovilla/13.webp",
-            "widthPercent": 30,
-            "fit": "cover",
-            "aspectRatio": "1 / 1",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-08",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/apple-condovilla/14.webp",
-            "widthPercent": 30,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-end"
-          },
-          {
-            "image": "/images/projects/apple-condovilla/15.webp",
-            "widthPercent": 30,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "slug": "better-goods",
     "code": "HAF_214",
     "title": "Better Goods",
@@ -5236,8 +5017,8 @@
   {
     "slug": "j-germeister-booth",
     "code": "HAF_309",
-    "title": "J\u00e4germeister Booth",
-    "subtitle": "J\u00e4germeister Booth by HAF WERKS",
+    "title": "Jägermeister Booth",
+    "subtitle": "Jägermeister Booth by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
@@ -5247,7 +5028,7 @@
     "specs": [
       {
         "label": "Project",
-        "value": "J\u00e4germeister Booth"
+        "value": "Jägermeister Booth"
       },
       {
         "label": "Type",
@@ -5331,8 +5112,8 @@
   {
     "slug": "j-germeister-x-ardneks",
     "code": "HAF_325",
-    "title": "J\u00e4germeister X Ardneks",
-    "subtitle": "J\u00e4germeister X Ardneks by HAF WERKS",
+    "title": "Jägermeister X Ardneks",
+    "subtitle": "Jägermeister X Ardneks by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
@@ -5342,7 +5123,7 @@
     "specs": [
       {
         "label": "Project",
-        "value": "J\u00e4germeister X Ardneks"
+        "value": "Jägermeister X Ardneks"
       },
       {
         "label": "Type",
@@ -8158,7 +7939,7 @@
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
-    "location": "\u2026",
+    "location": "…",
     "status": "Finished, 2024",
     "coverImageUrl": "/images/projects/guess/01.webp",
     "specs": [
@@ -8172,7 +7953,7 @@
       },
       {
         "label": "Location",
-        "value": "\u2026"
+        "value": "…"
       },
       {
         "label": "Status",
@@ -10300,9 +10081,9 @@
       "Interior",
       "Spatial Design"
     ],
-    "year": "Finished, 2026",
+    "year": "Finished, 2024",
     "location": "Jakarta",
-    "status": "Finished, 2026",
+    "status": "Finished, 2024",
     "coverImageUrl": "/images/projects/rd-apartment/01.webp",
     "specs": [
       {
@@ -10319,7 +10100,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2026"
+        "value": "Finished, 2024"
       }
     ],
     "layoutRows": [
@@ -10345,18 +10126,19 @@
         "sectionHeight": "100vh",
         "sizingMode": "cover",
         "gap": "30px",
-        "justifyContent": "space-between",
+        "justifyContent": "flex-end",
         "columns": [
           {
-            "image": "/images/projects/rd-apartment/02.webp",
-            "widthPercent": 48,
+            "image": "/images/projects/rd-apartment/03.webp",
+            "widthPercent": 30,
             "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-end"
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/rd-apartment/03.webp",
-            "widthPercent": 32,
+            "image": "/images/projects/rd-apartment/04.webp",
+            "video": "/images/projects/rd-apartment/video-lounge.mp4",
+            "widthPercent": 35,
             "fit": "cover",
             "aspectRatio": "2 / 3",
             "verticalAlign": "flex-start"
@@ -10368,22 +10150,21 @@
         "sectionHeight": "100vh",
         "sizingMode": "cover",
         "gap": "30px",
-        "justifyContent": "space-between",
+        "justifyContent": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/rd-apartment/04.webp",
-            "video": "/images/projects/rd-apartment/video-lounge.mp4",
+            "image": "/images/projects/rd-apartment/05.webp",
             "widthPercent": 35,
             "fit": "cover",
             "aspectRatio": "2 / 3",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/rd-apartment/05.webp",
-            "widthPercent": 35,
+            "image": "/images/projects/rd-apartment/07.webp",
+            "widthPercent": 30,
             "fit": "cover",
             "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-end"
+            "verticalAlign": "flex-start"
           }
         ]
       },
@@ -10391,31 +10172,8 @@
         "id": "row-03",
         "sectionHeight": "100vh",
         "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/rd-apartment/06.webp",
-            "widthPercent": 48,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-end"
-          },
-          {
-            "image": "/images/projects/rd-apartment/07.webp",
-            "widthPercent": 32,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-start"
-          }
-        ]
-      },
-      {
-        "id": "row-04",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
         "gap": "0px",
-        "justifyContent": "center",
+        "justifyContent": "flex-end",
         "columns": [
           {
             "image": "/images/projects/rd-apartment/08.webp",
@@ -10428,26 +10186,50 @@
         ]
       },
       {
-        "id": "row-05",
+        "id": "row-04",
         "sectionHeight": "100vh",
         "sizingMode": "cover",
         "gap": "30px",
         "justifyContent": "space-between",
         "columns": [
           {
-            "image": "/images/projects/rd-apartment/10.webp",
-            "widthPercent": 48,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-start"
-          },
-          {
             "image": "/images/projects/rd-apartment/09.webp",
             "video": "/images/projects/rd-apartment/video-corridor.mp4",
             "widthPercent": 32,
             "fit": "cover",
             "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/rd-apartment/12.webp",
+            "widthPercent": 48,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
             "verticalAlign": "flex-end"
+          }
+        ]
+      },
+      {
+        "id": "row-05",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "flex-end",
+        "columns": [
+          {
+            "image": "/images/projects/rd-apartment/11.webp",
+            "video": "/images/projects/rd-apartment/video-bedroom.mp4",
+            "widthPercent": 30,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/rd-apartment/13.webp",
+            "widthPercent": 35,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
           }
         ]
       },
@@ -10456,22 +10238,21 @@
         "sectionHeight": "100vh",
         "sizingMode": "cover",
         "gap": "30px",
-        "justifyContent": "space-between",
+        "justifyContent": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/rd-apartment/12.webp",
+            "image": "/images/projects/rd-apartment/14.webp",
+            "widthPercent": 32,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/rd-apartment/15.webp",
             "widthPercent": 48,
             "fit": "cover",
             "aspectRatio": "3 / 2",
             "verticalAlign": "flex-start"
-          },
-          {
-            "image": "/images/projects/rd-apartment/11.webp",
-            "video": "/images/projects/rd-apartment/video-bedroom.mp4",
-            "widthPercent": 35,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-end"
           }
         ]
       },
@@ -10483,17 +10264,17 @@
         "justifyContent": "space-between",
         "columns": [
           {
-            "image": "/images/projects/rd-apartment/13.webp",
+            "image": "/images/projects/rd-apartment/16.webp",
             "widthPercent": 32,
             "fit": "cover",
             "aspectRatio": "2 / 3",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/rd-apartment/14.webp",
-            "widthPercent": 32,
+            "image": "/images/projects/rd-apartment/17.webp",
+            "widthPercent": 48,
             "fit": "cover",
-            "aspectRatio": "2 / 3",
+            "aspectRatio": "3 / 2",
             "verticalAlign": "flex-end"
           }
         ]
@@ -10502,22 +10283,15 @@
         "id": "row-08",
         "sectionHeight": "100vh",
         "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
+        "gap": "0px",
+        "justifyContent": "center",
         "columns": [
           {
-            "image": "/images/projects/rd-apartment/15.webp",
-            "widthPercent": 48,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-end"
-          },
-          {
-            "image": "/images/projects/rd-apartment/16.webp",
-            "widthPercent": 32,
+            "image": "/images/projects/rd-apartment/18.webp",
+            "widthPercent": 35,
             "fit": "cover",
             "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-start"
+            "verticalAlign": "center"
           }
         ]
       },
@@ -10526,38 +10300,15 @@
         "sectionHeight": "100vh",
         "sizingMode": "cover",
         "gap": "30px",
-        "justifyContent": "space-between",
-        "columns": [
-          {
-            "image": "/images/projects/rd-apartment/17.webp",
-            "widthPercent": 48,
-            "fit": "cover",
-            "aspectRatio": "3 / 2",
-            "verticalAlign": "flex-start"
-          },
-          {
-            "image": "/images/projects/rd-apartment/18.webp",
-            "widthPercent": 32,
-            "fit": "cover",
-            "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-end"
-          }
-        ]
-      },
-      {
-        "id": "row-10",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
-        "justifyContent": "space-between",
+        "justifyContent": "flex-end",
         "columns": [
           {
             "image": "/images/projects/rd-apartment/18.webp",
             "video": "/images/projects/rd-apartment/video-hardware.mp4",
-            "widthPercent": 35,
+            "widthPercent": 30,
             "fit": "cover",
             "aspectRatio": "2 / 3",
-            "verticalAlign": "flex-end"
+            "verticalAlign": "flex-start"
           },
           {
             "image": "/images/projects/rd-apartment/19.webp",
@@ -10566,6 +10317,68 @@
             "fit": "cover",
             "aspectRatio": "2 / 3",
             "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-10",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/rd-apartment/20.webp",
+            "widthPercent": 32,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/rd-apartment/23.webp",
+            "widthPercent": 48,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-11",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "space-between",
+        "columns": [
+          {
+            "image": "/images/projects/rd-apartment/21.webp",
+            "widthPercent": 32,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-end"
+          },
+          {
+            "image": "/images/projects/rd-apartment/24.webp",
+            "widthPercent": 48,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-12",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "center",
+        "columns": [
+          {
+            "image": "/images/projects/rd-apartment/22.webp",
+            "widthPercent": 35,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "center"
           }
         ]
       }

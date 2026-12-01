@@ -46,35 +46,38 @@ export default function InformationPage() {
             </div>
           </div>
 
-          {/* Row 2: People */}
-          <div className="infoRow infoRowFilled">
-            {/* Col 1: people label */}
-            <div className="infoCol1">
-              <span className="whiteBlock">people</span>
-            </div>
+          {/* Row 2 & 3: People + Studio (Unified white background block) */}
+          <div className="infoPeopleStudioGroup">
+            {/* Row 2: People */}
+            <div className="infoRow infoRowFilled">
+              {/* Col 1: people label */}
+              <div className="infoCol1">
+                <span className="whiteBlock">people</span>
+              </div>
 
-            {/* Col 2 Offset (227.94px) landing in Col 3 */}
-            <div className="infoCol2Offset">
-              <div className="infoPeopleBlock">
-                <p className="infoPeopleText">{info.people.join(', ')}</p>
+              {/* Col 2 Offset (227.94px) landing in Col 3 */}
+              <div className="infoCol2Offset">
+                <div className="infoPeopleBlock">
+                  <p className="infoPeopleText">{info.people.join(', ')}</p>
+                </div>
               </div>
             </div>
-          </div>
 
-          {/* Row 3: Studio */}
-          <div className="infoRow infoRowFilled">
-            {/* Col 1: studio label */}
-            <div className="infoCol1">
-              <span className="whiteBlock">studio</span>
-            </div>
+            {/* Row 3: Studio */}
+            <div className="infoRow infoRowFilled">
+              {/* Col 1: studio label */}
+              <div className="infoCol1">
+                <span className="whiteBlock">studio</span>
+              </div>
 
-            {/* Col 2 & Col 3 Container */}
-            <div className="infoCol23Wrapper">
-              {/* Col 2: empty spacer (107.94px) */}
-              <div className="infoStudioSpacer" aria-hidden="true" />
+              {/* Col 2 & Col 3 Container */}
+              <div className="infoCol23Wrapper">
+                {/* Col 2: empty spacer (107.94px) */}
+                <div className="infoStudioSpacer" aria-hidden="true" />
 
-              {/* Col 3: Location */}
-              <span className="whiteBlock">{info.studio.location}</span>
+                {/* Col 3: Location */}
+                <span className="whiteBlock">{info.studio.location}</span>
+              </div>
             </div>
           </div>
         </div>
@@ -128,19 +131,22 @@ export default function InformationPage() {
           </div>
         </div>
 
-        {/* Section 3: People */}
-        <div className="infoMobileSection">
-          <div className="infoMobileLabel">People</div>
-          <div className="infoMobileContent infoMobilePeopleText">
-            {info.people.join(', ')}
+        {/* Section 3 & 4: People + Studio (Unified white background block) */}
+        <div className="infoMobilePeopleStudioGroup">
+          {/* Section 3: People */}
+          <div className="infoMobileSection">
+            <div className="infoMobileLabel">People</div>
+            <div className="infoMobileContent infoMobilePeopleText">
+              {info.people.join(', ')}
+            </div>
           </div>
-        </div>
 
-        {/* Section 4: Studio */}
-        <div className="infoMobileSection">
-          <div className="infoMobileLabel">Studio</div>
-          <div className="infoMobileContent infoMobileStudioText">
-            {info.studio.location}
+          {/* Section 4: Studio */}
+          <div className="infoMobileSection">
+            <div className="infoMobileLabel">Studio</div>
+            <div className="infoMobileContent infoMobileStudioText">
+              {info.studio.location}
+            </div>
           </div>
         </div>
 

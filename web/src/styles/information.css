@@ -37,6 +37,14 @@
 }
 
 /* Rows with solid white background fill (People & Studio) */
+.infoPeopleStudioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 68px;
+  width: 100%;
+  background-color: var(--color-white);
+}
+
 .infoRowFilled,
 .infoTop>.infoRow:nth-child(2),
 .infoTop>.infoRow:nth-child(3) {
@@ -323,6 +331,14 @@
     padding: 0;
     width: 100%;
     box-sizing: border-box;
+  }
+
+  .infoMobilePeopleStudioGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 84px;
+    width: 100%;
+    background-color: var(--color-white);
   }
 
   .infoMobileSection {

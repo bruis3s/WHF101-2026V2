@@ -43,6 +43,7 @@ MAP = {
     'saucony-x-jd-id': 'HAF347 - SAUCONY x JD.ID (DONE)',
     'norda-seek-grand-indonesia': 'HAF349 - NORDA (DONE)/SEEK - GRAND INDONESIA',
     'norda-seek-plaza-senayan': 'HAF349 - NORDA (DONE)/SEEK - PLAZA SENAYAN',
+    'brightspot-2025': 'HAF351 -  BRIGHTSPOT 2025',
     'saucony-ss26': 'HAF353 - SAUCONY SS26 (DONE)',
     'brightspot-agora-2025': 'HAF354 - BRIGHTSPOT AGORA 2025 (DONE)',
     'brightspot-agora-2026': 'HAF360 - BRIGHTSPOT AGORA 2026 (DONE)',

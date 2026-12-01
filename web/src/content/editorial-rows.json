@@ -5,6 +5,17 @@
     "gap": "0px",
     "items": [
       {
+        "title": "Brightspot 2025",
+        "category": "Installation",
+        "year": "Finished, 2025",
+        "width": "45.0%",
+        "aspectRatio": 1.5,
+        "imgUrl": "/images/projects/brightspot-2025.webp",
+        "slug": "brightspot-2025",
+        "code": "HAF_351",
+        "location": "Jakarta"
+      },
+      {
         "title": "RD Apartment",
         "category": "Interior",
         "year": "Finished, 2024",
@@ -13,17 +24,6 @@
         "imgUrl": "/images/projects/rd-apartment.webp",
         "slug": "rd-apartment",
         "code": "HAF_211",
-        "location": "Jakarta"
-      },
-      {
-        "title": "BRIGHTSPOT AGORA 2026",
-        "category": "Installation",
-        "year": "Finished, 2026",
-        "width": "40.0%",
-        "aspectRatio": 0.833,
-        "imgUrl": "/images/projects/brightspot-agora-2026.webp",
-        "slug": "brightspot-agora-2026",
-        "code": "HAF_360",
         "location": "Jakarta"
       }
     ]
@@ -34,6 +34,17 @@
     "gap": "10px",
     "items": [
       {
+        "title": "BRIGHTSPOT AGORA 2026",
+        "category": "Installation",
+        "year": "Finished, 2026",
+        "width": "40.0%",
+        "aspectRatio": 0.833,
+        "imgUrl": "/images/projects/brightspot-agora-2026.webp",
+        "slug": "brightspot-agora-2026",
+        "code": "HAF_360",
+        "location": "Jakarta"
+      },
+      {
         "title": "SOSCO DINNER GATHERING SS27",
         "category": "Installation",
         "year": "Completed, 2026",
@@ -43,7 +54,14 @@
         "slug": "sosco-dinner-gathering-ss27",
         "code": "HAF_364",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 3,
+    "justify": "flex-start",
+    "gap": "10px",
+    "items": [
       {
         "title": "Nasgero SCBD",
         "category": "Interior",
@@ -55,14 +73,7 @@
         "code": "HAF_235",
         "location": "Fairgrounds SCBD, Jakarta Selatan",
         "status": "Completed, 2026"
-      }
-    ]
-  },
-  {
-    "rowIndex": 3,
-    "justify": "flex-start",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "180SPM AEON BSD",
         "category": "Interior",
@@ -73,7 +84,14 @@
         "slug": "180spm-aeon-bsd",
         "code": "HAF_224",
         "location": "BSD, Tangerang"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 4,
+    "justify": "space-between",
+    "gap": "0px",
+    "items": [
       {
         "title": "The Goods Diner",
         "category": "Interior",
@@ -84,14 +102,7 @@
         "slug": "the-goods-diner",
         "code": "HAF_223",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 4,
-    "justify": "space-between",
-    "gap": "0px",
-    "items": [
+      },
       {
         "title": "Real Heavy",
         "category": "Interior",
@@ -102,7 +113,14 @@
         "slug": "real-heavy",
         "code": "HAF_225",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 5,
+    "justify": "flex-end",
+    "gap": "10px",
+    "items": [
       {
         "title": "Demie Bakmie Depok",
         "category": "Interior",
@@ -113,14 +131,7 @@
         "slug": "demie-bakmie-depok",
         "code": "HAF_226",
         "location": "Depok"
-      }
-    ]
-  },
-  {
-    "rowIndex": 5,
-    "justify": "flex-end",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Demie Bakmie BLOK M",
         "category": "Interior",
@@ -131,7 +142,14 @@
         "slug": "demie-bakmie-blok-m",
         "code": "HAF_227",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 6,
+    "justify": "flex-start",
+    "gap": "10px",
+    "items": [
       {
         "title": "Dickies Photobox",
         "category": "Installation",
@@ -142,14 +160,7 @@
         "slug": "dickies-photobox",
         "code": "HAF_346",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 6,
-    "justify": "flex-start",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Saucony AW25",
         "category": "Installation",
@@ -160,7 +171,14 @@
         "slug": "saucony-aw25",
         "code": "HAF_342",
         "location": "Plaza Senayan, 3rd Floor"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 7,
+    "justify": "space-between",
+    "gap": "0px",
+    "items": [
       {
         "title": "Saucony X JD.ID",
         "category": "Installation",
@@ -171,14 +189,7 @@
         "slug": "saucony-x-jd-id",
         "code": "HAF_347",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 7,
-    "justify": "space-between",
-    "gap": "0px",
-    "items": [
+      },
       {
         "title": "NORDA - Seek - Grand Indonesia",
         "category": "Installation",
@@ -189,7 +200,14 @@
         "slug": "norda-seek-grand-indonesia",
         "code": "HAF_349",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 8,
+    "justify": "flex-end",
+    "gap": "10px",
+    "items": [
       {
         "title": "NORDA - Seek - Plaza Senayan",
         "category": "Installation",
@@ -200,14 +218,7 @@
         "slug": "norda-seek-plaza-senayan",
         "code": "HAF_350",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 8,
-    "justify": "flex-end",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "SAUCONY SS26",
         "category": "Installation",
@@ -218,7 +229,14 @@
         "slug": "saucony-ss26",
         "code": "HAF_353",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 9,
+    "justify": "flex-start",
+    "gap": "10px",
+    "items": [
       {
         "title": "BRIGHTSPOT AGORA 2025",
         "category": "Installation",
@@ -229,14 +247,7 @@
         "slug": "brightspot-agora-2025",
         "code": "HAF_354",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 9,
-    "justify": "flex-start",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Besarati & KYND Office",
         "category": "Architecture",
@@ -247,7 +258,14 @@
         "slug": "besarati-kynd-office",
         "code": "HAF_103",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 10,
+    "justify": "space-between",
+    "gap": "0px",
+    "items": [
       {
         "title": "Besarati Slowbar",
         "category": "Architecture",
@@ -258,14 +276,7 @@
         "slug": "besarati-slowbar",
         "code": "HAF_104",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 10,
-    "justify": "space-between",
-    "gap": "0px",
-    "items": [
+      },
       {
         "title": "Toko Misteri",
         "category": "Interior",
@@ -276,7 +287,14 @@
         "slug": "toko-misteri",
         "code": "HAF_209",
         "location": "BSD"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 11,
+    "justify": "flex-end",
+    "gap": "10px",
+    "items": [
       {
         "title": "Zodiac",
         "category": "Interior",
@@ -287,14 +305,7 @@
         "slug": "zodiac",
         "code": "HAF_210",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 11,
-    "justify": "flex-end",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Better Goods",
         "category": "Interior",
@@ -305,7 +316,14 @@
         "slug": "better-goods",
         "code": "HAF_214",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 12,
+    "justify": "flex-start",
+    "gap": "10px",
+    "items": [
       {
         "title": "Kultura",
         "category": "Interior",
@@ -317,14 +335,7 @@
         "code": "HAF_242",
         "location": "Jakarta",
         "status": "Completed, 2023"
-      }
-    ]
-  },
-  {
-    "rowIndex": 12,
-    "justify": "flex-start",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Dickies",
         "category": "Interior",
@@ -335,7 +346,14 @@
         "slug": "dickies",
         "code": "HAF_218",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 13,
+    "justify": "space-between",
+    "gap": "0px",
+    "items": [
       {
         "title": "Sideroom",
         "category": "Interior",
@@ -346,14 +364,7 @@
         "slug": "sideroom",
         "code": "HAF_215",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 13,
-    "justify": "space-between",
-    "gap": "0px",
-    "items": [
+      },
       {
         "title": "Salomon",
         "category": "Interior",
@@ -364,7 +375,14 @@
         "slug": "salomon",
         "code": "HAF_219",
         "location": "Jakarta"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 14,
+    "justify": "flex-end",
+    "gap": "10px",
+    "items": [
       {
         "title": "Dickies Central GI",
         "category": "Interior",
@@ -375,16 +393,9 @@
         "slug": "dickies-central-gi",
         "code": "HAF_221",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 14,
-    "justify": "flex-end",
-    "gap": "10px",
-    "items": [
+      },
       {
-        "title": "Jägermeister X Ardneks",
+        "title": "J\u00e4germeister X Ardneks",
         "category": "Installation",
         "year": "Finished, 2024",
         "width": "40.0%",
@@ -392,17 +403,6 @@
         "imgUrl": "/images/projects/j-germeister-x-ardneks.webp",
         "slug": "j-germeister-x-ardneks",
         "code": "HAF_325",
-        "location": "Jakarta"
-      },
-      {
-        "title": "Brightspot Foodpark",
-        "category": "Installation",
-        "year": "Finished, 2024",
-        "width": "35.0%",
-        "aspectRatio": 0.75,
-        "imgUrl": "/images/projects/brightspot-foodpark.webp",
-        "slug": "brightspot-foodpark",
-        "code": "HAF_327",
         "location": "Jakarta"
       }
     ]
@@ -413,6 +413,17 @@
     "gap": "10px",
     "items": [
       {
+        "title": "Brightspot Foodpark",
+        "category": "Installation",
+        "year": "Finished, 2024",
+        "width": "35.0%",
+        "aspectRatio": 0.75,
+        "imgUrl": "/images/projects/brightspot-foodpark.webp",
+        "slug": "brightspot-foodpark",
+        "code": "HAF_327",
+        "location": "Jakarta"
+      },
+      {
         "title": "Guess",
         "category": "Installation",
         "year": "Finished, 2024",
@@ -421,17 +432,6 @@
         "imgUrl": "/images/projects/guess.webp",
         "slug": "guess",
         "code": "HAF_331",
-        "location": "Jakarta"
-      },
-      {
-        "title": "Brightspot Agora",
-        "category": "Installation",
-        "year": "Finished, 2024",
-        "width": "40.0%",
-        "aspectRatio": 1.5,
-        "imgUrl": "/images/projects/brightspot-agora.webp",
-        "slug": "brightspot-agora",
-        "code": "HAF_332",
         "location": "Jakarta"
       }
     ]
@@ -442,6 +442,17 @@
     "gap": "0px",
     "items": [
       {
+        "title": "Brightspot Agora",
+        "category": "Installation",
+        "year": "Finished, 2024",
+        "width": "40.0%",
+        "aspectRatio": 1.5,
+        "imgUrl": "/images/projects/brightspot-agora.webp",
+        "slug": "brightspot-agora",
+        "code": "HAF_332",
+        "location": "Jakarta"
+      },
+      {
         "title": "USS 24 Dickies",
         "category": "Installation",
         "year": "Finished, 2024",
@@ -450,17 +461,6 @@
         "imgUrl": "/images/projects/uss-24-dickies.webp",
         "slug": "uss-24-dickies",
         "code": "HAF_336",
-        "location": "Jakarta"
-      },
-      {
-        "title": "USS 24 Saucony",
-        "category": "Installation",
-        "year": "Finished,2024",
-        "width": "40.0%",
-        "aspectRatio": 0.667,
-        "imgUrl": "/images/projects/uss-24-saucony.webp",
-        "slug": "uss-24-saucony",
-        "code": "HAF_337",
         "location": "Jakarta"
       }
     ]
@@ -471,6 +471,17 @@
     "gap": "10px",
     "items": [
       {
+        "title": "USS 24 Saucony",
+        "category": "Installation",
+        "year": "Finished,2024",
+        "width": "40.0%",
+        "aspectRatio": 0.667,
+        "imgUrl": "/images/projects/uss-24-saucony.webp",
+        "slug": "uss-24-saucony",
+        "code": "HAF_337",
+        "location": "Jakarta"
+      },
+      {
         "title": "Dickies FW25",
         "category": "Installation",
         "year": "Finished, 2025",
@@ -479,17 +490,6 @@
         "imgUrl": "/images/projects/dickies-fw25.webp",
         "slug": "dickies-fw25",
         "code": "HAF_339",
-        "location": "Jakarta"
-      },
-      {
-        "title": "Yesterday Backyard",
-        "category": "Architecture",
-        "year": "Conceptual, 2023",
-        "width": "45.0%",
-        "aspectRatio": 1.778,
-        "imgUrl": "/images/projects/yesterday-backyard.webp",
-        "slug": "yesterday-backyard",
-        "code": "HAF_101",
         "location": "Jakarta"
       }
     ]
@@ -500,6 +500,17 @@
     "gap": "10px",
     "items": [
       {
+        "title": "Yesterday Backyard",
+        "category": "Architecture",
+        "year": "Conceptual, 2023",
+        "width": "45.0%",
+        "aspectRatio": 1.778,
+        "imgUrl": "/images/projects/yesterday-backyard.webp",
+        "slug": "yesterday-backyard",
+        "code": "HAF_101",
+        "location": "Jakarta"
+      },
+      {
         "title": "Sporting Supply CO",
         "category": "Interior",
         "year": "Finished, 2024",
@@ -509,7 +520,14 @@
         "slug": "sporting-supply-co",
         "code": "HAF_203",
         "location": "Tangerang Selatan"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 19,
+    "justify": "space-between",
+    "gap": "0px",
+    "items": [
       {
         "title": "Dave's Residence",
         "category": "Interior",
@@ -520,14 +538,7 @@
         "slug": "dave-s-residence",
         "code": "HAF_205",
         "location": "Tangerang"
-      }
-    ]
-  },
-  {
-    "rowIndex": 19,
-    "justify": "space-between",
-    "gap": "0px",
-    "items": [
+      },
       {
         "title": "Seek Office",
         "category": "Interior",
@@ -538,7 +549,14 @@
         "slug": "seek-office",
         "code": "HAF_207",
         "location": "Jakarta Selatan"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 20,
+    "justify": "flex-end",
+    "gap": "10px",
+    "items": [
       {
         "title": "MASSHIRO",
         "category": "Installation",
@@ -549,14 +567,7 @@
         "slug": "masshiro",
         "code": "HAF_308",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 20,
-    "justify": "flex-end",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Sonaa Cafe",
         "category": "Interior",
@@ -567,7 +578,14 @@
         "slug": "sonaa-cafe",
         "code": "HAF_208",
         "location": "Jakarta Selatan"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 21,
+    "justify": "flex-start",
+    "gap": "0px",
+    "items": [
       {
         "title": "Daniel's Room",
         "category": "Interior",
@@ -578,16 +596,9 @@
         "slug": "daniel-s-room",
         "code": "HAF_202",
         "location": "Tangerang Selatan"
-      }
-    ]
-  },
-  {
-    "rowIndex": 21,
-    "justify": "flex-start",
-    "gap": "0px",
-    "items": [
+      },
       {
-        "title": "Jägermeister Booth",
+        "title": "J\u00e4germeister Booth",
         "category": "Installation",
         "year": "Finished, 2024",
         "width": "45.0%",

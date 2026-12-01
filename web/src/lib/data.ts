@@ -38,7 +38,9 @@ export function getCaseStudy(slug: string): CaseStudy | null {
       ((slug === 'sosco-diner-gathering' || slug === 'sosco-dinner-gathering') &&
         c.slug === 'sosco-dinner-gathering-ss27') ||
       ((slug === 'haf211-rd-apartment' || slug === 'rd-appartment' || slug === 'haf-211-rd-apartment') &&
-        c.slug === 'rd-apartment')
+        c.slug === 'rd-apartment') ||
+      ((slug === 'haf351-brightspot-2025' || slug === 'haf-351-brightspot-2025') &&
+        c.slug === 'brightspot-2025')
   );
   if (matched) return matched;
 
@@ -100,6 +102,7 @@ export function getCaseStudySlugs(): string[] {
       'sosco-dinner-gathering',
       'haf211-rd-apartment',
       'rd-appartment',
+      'haf351-brightspot-2025',
     ])
   );
 }

@@ -76,6 +76,7 @@ const THUMBNAILS: Record<string, string> = {
   'haf242-kultura': '/images/thumbnails/list/haf242-kultura.webp',
   'haf235-nasgero-scbd': '/images/thumbnails/list/haf235-nasgero-scbd.webp',
   'rd-apartment': '/images/thumbnails/list/rd-apartment.webp',
+  'brightspot-2025': '/images/thumbnails/list/brightspot-2025.webp',
 };
 
 // Exact Framer specifications: [width, X position, Y position]
@@ -116,6 +117,7 @@ const HOVER_SPECS: Record<string, HoverSpec> = {
   'norda-seek-plaza-senayan': { width: 300, x: 340.87, y: -538.39 },
   'saucony-ss26': { width: 500, x: 100.87, y: -548.39 },
   'brightspot-agora-2025': { width: 300, x: 460.87, y: -438.39 },
+  'brightspot-2025': { width: 500, x: 200.0, y: -410.0 },
   'brightspot-agora-2026': { width: 500, x: 257.68, y: -390.93 },
   'sosco-dinner-gathering-ss27': { width: 500, x: 117.68, y: -380.93 },
   'haf242-kultura': { width: 500, x: 140.0, y: -350.0 },

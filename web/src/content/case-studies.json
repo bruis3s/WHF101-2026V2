@@ -5017,8 +5017,8 @@
   {
     "slug": "j-germeister-booth",
     "code": "HAF_309",
-    "title": "Jägermeister Booth",
-    "subtitle": "Jägermeister Booth by HAF WERKS",
+    "title": "J\u00e4germeister Booth",
+    "subtitle": "J\u00e4germeister Booth by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
@@ -5028,7 +5028,7 @@
     "specs": [
       {
         "label": "Project",
-        "value": "Jägermeister Booth"
+        "value": "J\u00e4germeister Booth"
       },
       {
         "label": "Type",
@@ -5112,8 +5112,8 @@
   {
     "slug": "j-germeister-x-ardneks",
     "code": "HAF_325",
-    "title": "Jägermeister X Ardneks",
-    "subtitle": "Jägermeister X Ardneks by HAF WERKS",
+    "title": "J\u00e4germeister X Ardneks",
+    "subtitle": "J\u00e4germeister X Ardneks by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
@@ -5123,7 +5123,7 @@
     "specs": [
       {
         "label": "Project",
-        "value": "Jägermeister X Ardneks"
+        "value": "J\u00e4germeister X Ardneks"
       },
       {
         "label": "Type",
@@ -7939,7 +7939,7 @@
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
-    "location": "…",
+    "location": "\u2026",
     "status": "Finished, 2024",
     "coverImageUrl": "/images/projects/guess/01.webp",
     "specs": [
@@ -7953,7 +7953,7 @@
       },
       {
         "label": "Location",
-        "value": "…"
+        "value": "\u2026"
       },
       {
         "label": "Status",
@@ -10379,6 +10379,190 @@
             "fit": "cover",
             "aspectRatio": "2 / 3",
             "verticalAlign": "center"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "brightspot-2025",
+    "code": "HAF_351",
+    "title": "Brightspot 2025",
+    "subtitle": "Brightspot 2025 by HAF WERKS",
+    "projectType": "Installation",
+    "category": "Installation",
+    "discipline": [
+      "Installation",
+      "Spatial Design"
+    ],
+    "year": "Finished, 2025",
+    "location": "Jakarta",
+    "status": "Finished, 2025",
+    "coverImageUrl": "/images/projects/brightspot-2025/01.webp",
+    "specs": [
+      {
+        "label": "Project",
+        "value": "Brightspot 2025"
+      },
+      {
+        "label": "Type",
+        "value": "Installation"
+      },
+      {
+        "label": "Location",
+        "value": "Jakarta"
+      },
+      {
+        "label": "Status",
+        "value": "Finished, 2025"
+      }
+    ],
+    "layoutRows": [
+      {
+        "id": "row-hero",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-end",
+        "columns": [
+          {
+            "image": "/images/projects/brightspot-2025/01.webp",
+            "widthPercent": 100,
+            "fit": "cover",
+            "priority": true,
+            "aspectRatio": "3 / 2"
+          }
+        ],
+        "verticalAlign": "flex-start"
+      },
+      {
+        "id": "row-01",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "flex-start",
+        "columns": [
+          {
+            "video": "/images/projects/brightspot-2025/video-walkthrough.mp4",
+            "widthPercent": 32,
+            "fit": "cover",
+            "aspectRatio": "1126 / 1518",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/brightspot-2025/02.webp",
+            "widthPercent": 55,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-02",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "flex-end",
+        "columns": [
+          {
+            "image": "/images/projects/brightspot-2025/03.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/brightspot-2025/04.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-end"
+          }
+        ]
+      },
+      {
+        "id": "row-03",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-start",
+        "columns": [
+          {
+            "video": "/images/projects/brightspot-2025/video-render.mp4",
+            "widthPercent": 65,
+            "fit": "cover",
+            "aspectRatio": "1308 / 734",
+            "verticalAlign": "flex-end"
+          }
+        ]
+      },
+      {
+        "id": "row-04",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "space-between",
+        "columns": [
+          {
+            "image": "/images/projects/brightspot-2025/05.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "1125 / 1486",
+            "verticalAlign": "flex-end"
+          },
+          {
+            "image": "/images/projects/brightspot-2025/06.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-05",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "flex-end",
+        "columns": [
+          {
+            "image": "/images/projects/brightspot-2025/07.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/brightspot-2025/08.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "2 / 3",
+            "verticalAlign": "flex-end"
+          }
+        ]
+      },
+      {
+        "id": "row-06",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/brightspot-2025/09.webp",
+            "widthPercent": 35,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/brightspot-2025/10.webp",
+            "widthPercent": 20,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
           }
         ]
       }

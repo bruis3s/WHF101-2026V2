@@ -233,19 +233,6 @@
     font-size: var(--font-size-mobile) !important;
     line-height: 16px !important;
   }
-
-  /* Show bottom view switcher pill on mobile on explore page */
-  .explorePage .bottomBar {
-    display: flex !important;
-    bottom: 15px;
-    gap: 8px;
-  }
-
-  .explorePage .switcherButton {
-    font-size: var(--font-size-mobile);
-    height: 24px;
-    padding: 2px 8px;
-  }
 }
 
 /* Fallback box if image is missing */

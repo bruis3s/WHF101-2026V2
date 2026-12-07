@@ -210,7 +210,7 @@
   margin-right: calc(-1 * var(--margin));
   margin-top: calc(-1 * var(--margin));
   min-height: calc(100vh - var(--margin));
-  background-color: var(--color-white);
+  background-color: transparent;
   position: relative;
   padding: 0 0 42.5px 0;
   box-sizing: border-box;
@@ -225,7 +225,7 @@
   display: flex;
   flex-direction: column;
   gap: 0;
-  background-color: var(--color-white);
+  background-color: transparent;
 }
 
 .listHeader {
@@ -543,10 +543,10 @@
   }
 
   .filterButton {
-    background: transparent;
+    background: var(--color-white);
     border: none;
-    padding: 0;
-    margin: 0;
+    padding: 0 4px;
+    margin: 0 0 0 -4px;
     cursor: pointer;
     font-family: var(--font-primary);
     font-size: var(--font-size-mobile);
@@ -596,8 +596,9 @@
   }
 
   .colTitle .cellBox {
-    padding: 0;
-    margin: 0;
+    background-color: var(--color-white);
+    padding: 0 4px;
+    margin: 0 0 0 -4px;
     height: fit-content;
     line-height: 19px;
   }

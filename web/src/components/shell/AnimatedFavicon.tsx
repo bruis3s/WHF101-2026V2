@@ -6,40 +6,36 @@ const FRAMES = Array.from(
   { length: 9 },
   (_, i) => `/favicon/frame-${String(i + 1).padStart(2, '0')}.png`
 );
-const FRAME_INTERVAL_MS = 500; // 2 fps (stays under Chrome favicon repaint throttle)
+const FRAME_INTERVAL_MS = 250; // 4 fps stop-motion turntable
 
 export function AnimatedFavicon() {
   useEffect(() => {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReduced) return;
 
-    let cancelled = false;
-    let timerId: number | null = null;
-    let dataUrls: string[] = [];
-    let frame = 0;
+    FRAMES.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
 
-    // Remove existing static icon links so Chrome uses our single dynamic <link rel="icon">
     document.querySelectorAll('link[rel*="icon"]').forEach((el) => el.remove());
 
-    let link = document.createElement('link');
+    const link = document.createElement('link');
     link.rel = 'icon';
     link.type = 'image/png';
     link.href = FRAMES[0];
     document.head.appendChild(link);
 
+    let frame = 0;
+    let timerId: number | null = null;
+
     const tick = () => {
-      if (dataUrls.length === 0) return;
-      const next = document.createElement('link');
-      next.rel = 'icon';
-      next.type = 'image/png';
-      next.href = dataUrls[frame];
-      link.replaceWith(next);
-      link = next;
-      frame = (frame + 1) % dataUrls.length;
+      link.href = FRAMES[frame];
+      frame = (frame + 1) % FRAMES.length;
     };
 
     const start = () => {
-      if (timerId !== null || document.hidden || dataUrls.length === 0) return;
+      if (timerId !== null || document.hidden) return;
       tick();
       timerId = window.setInterval(tick, FRAME_INTERVAL_MS);
     };
@@ -56,38 +52,10 @@ export function AnimatedFavicon() {
       else start();
     };
 
-    // Convert all frames to PNG data URLs once so Chrome repaints reliably without cache hits
-    Promise.all(
-      FRAMES.map(
-        (src) =>
-          new Promise<string>((resolve) => {
-            const img = new window.Image();
-            img.onload = () => {
-              const canvas = document.createElement('canvas');
-              canvas.width = 64;
-              canvas.height = 64;
-              const ctx = canvas.getContext('2d');
-              if (ctx) {
-                ctx.drawImage(img, 0, 0, 64, 64);
-                resolve(canvas.toDataURL('image/png'));
-              } else {
-                resolve(src);
-              }
-            };
-            img.onerror = () => resolve(src);
-            img.src = src;
-          })
-      )
-    ).then((urls) => {
-      if (cancelled) return;
-      dataUrls = urls;
-      start();
-    });
-
+    start();
     document.addEventListener('visibilitychange', handleVisibility);
 
     return () => {
-      cancelled = true;
       stop();
       document.removeEventListener('visibilitychange', handleVisibility);
     };

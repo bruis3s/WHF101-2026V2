@@ -20,7 +20,7 @@
     "title": "Besarati Slowbar",
     "category": "Architecture",
     "location": "Jakarta",
-    "year": "2025",
+    "year": "2024",
     "slug": "besarati-slowbar"
   },
   {
@@ -171,7 +171,7 @@
     "code": "HAF_235",
     "title": "Nasgero SCBD",
     "category": "Interior",
-    "location": "Fairgrounds SCBD, Jakarta Selatan",
+    "location": "Jakarta Selatan",
     "year": "2026",
     "slug": "haf235-nasgero-scbd"
   },
@@ -180,7 +180,7 @@
     "title": "Kultura",
     "category": "Interior",
     "location": "Jakarta",
-    "year": "2025",
+    "year": "2026",
     "slug": "haf242-kultura"
   },
   {
@@ -193,7 +193,7 @@
   },
   {
     "code": "HAF_309",
-    "title": "J\u00e4germeister Booth",
+    "title": "Jägermeister Booth",
     "category": "Installation",
     "location": "Jakarta Selatan",
     "year": "2023",
@@ -201,7 +201,7 @@
   },
   {
     "code": "HAF_325",
-    "title": "J\u00e4germeister X Ardneks",
+    "title": "Jägermeister X Ardneks",
     "category": "Installation",
     "location": "Jakarta",
     "year": "2024",
@@ -212,7 +212,7 @@
     "title": "Brightspot Foodpark",
     "category": "Installation",
     "location": "Tangerang Selatan",
-    "year": "2024",
+    "year": "2023",
     "slug": "brightspot-foodpark"
   },
   {
@@ -324,7 +324,7 @@
     "title": "Brightspot Agora 2026",
     "category": "Installation",
     "location": "Jakarta",
-    "year": "2025",
+    "year": "2026",
     "slug": "brightspot-agora-2026"
   },
   {

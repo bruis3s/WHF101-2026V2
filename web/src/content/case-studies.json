@@ -1468,7 +1468,7 @@
     "subtitle": "Daniel's Room by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2023",
+    "year": "Finished, 2022",
     "location": "Tangerang Selatan",
     "status": "Completed",
     "coverImageUrl": "/images/projects/daniel-s-room/01.webp",
@@ -1487,7 +1487,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2023"
+        "value": "Finished, 2022"
       }
     ],
     "layoutRows": [
@@ -1618,9 +1618,9 @@
     "subtitle": "Sporting Supply CO by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2024",
+    "year": "Finished, 2023",
     "location": "Tangerang Selatan",
-    "status": "Finished, 2024",
+    "status": "Finished, 2023",
     "coverImageUrl": "/images/projects/sporting-supply-co/01.webp",
     "specs": [
       {
@@ -1637,7 +1637,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2023"
       }
     ],
     "layoutRows": [
@@ -1987,7 +1987,7 @@
     "subtitle": "Seek Office by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2024",
+    "year": "Finished, 2023",
     "location": "Jakarta Selatan",
     "status": "Completed",
     "coverImageUrl": "/images/projects/seek-office/01.webp",
@@ -2006,7 +2006,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2023"
       }
     ],
     "layoutRows": [
@@ -2176,7 +2176,7 @@
     "subtitle": "Sonaa Cafe by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2024",
+    "year": "Finished, 2023",
     "location": "Jakarta Selatan",
     "status": "Completed",
     "coverImageUrl": "/images/projects/sonaa-cafe/01.webp",
@@ -2195,7 +2195,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2023"
       }
     ],
     "layoutRows": [
@@ -3051,7 +3051,7 @@
     "subtitle": "Sideroom by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2023",
+    "year": "Finished, 2024",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/sideroom/01.webp",
@@ -3070,7 +3070,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2023"
+        "value": "Finished, 2024"
       }
     ],
     "layoutRows": [
@@ -3949,7 +3949,7 @@
     "subtitle": "Real Heavy by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2024",
+    "year": "Finished, 2025",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/real-heavy/01.webp",
@@ -3968,7 +3968,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2025"
       }
     ],
     "layoutRows": [
@@ -4044,7 +4044,7 @@
     "subtitle": "Demie Bakmie Depok by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2024",
+    "year": "Finished, 2025",
     "location": "Depok",
     "status": "Completed",
     "coverImageUrl": "/images/projects/demie-bakmie-depok/01.webp",
@@ -4063,7 +4063,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2025"
       }
     ],
     "layoutRows": [
@@ -4401,7 +4401,7 @@
     "subtitle": "Demie Bakmie BLOK M by HAF WERKS",
     "projectType": "Interior",
     "category": "Interior",
-    "year": "Finished, 2024",
+    "year": "Finished, 2025",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/demie-bakmie-blok-m/01.webp",
@@ -4420,7 +4420,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2025"
       }
     ],
     "layoutRows": [
@@ -4821,7 +4821,7 @@
     "subtitle": "MASSHIRO by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
-    "year": "Finished, 2024",
+    "year": "Finished, 2023",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/masshiro/01.webp",
@@ -4840,7 +4840,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2023"
       }
     ],
     "layoutRows": [
@@ -5017,18 +5017,18 @@
   {
     "slug": "j-germeister-booth",
     "code": "HAF_309",
-    "title": "J\u00e4germeister Booth",
-    "subtitle": "J\u00e4germeister Booth by HAF WERKS",
+    "title": "Jägermeister Booth",
+    "subtitle": "Jägermeister Booth by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
-    "year": "Finished, 2024",
+    "year": "Finished, 2023",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/j-germeister-booth/01.webp",
     "specs": [
       {
         "label": "Project",
-        "value": "J\u00e4germeister Booth"
+        "value": "Jägermeister Booth"
       },
       {
         "label": "Type",
@@ -5040,7 +5040,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2023"
       }
     ],
     "layoutRows": [
@@ -5112,8 +5112,8 @@
   {
     "slug": "j-germeister-x-ardneks",
     "code": "HAF_325",
-    "title": "J\u00e4germeister X Ardneks",
-    "subtitle": "J\u00e4germeister X Ardneks by HAF WERKS",
+    "title": "Jägermeister X Ardneks",
+    "subtitle": "Jägermeister X Ardneks by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
@@ -5123,7 +5123,7 @@
     "specs": [
       {
         "label": "Project",
-        "value": "J\u00e4germeister X Ardneks"
+        "value": "Jägermeister X Ardneks"
       },
       {
         "label": "Type",
@@ -5319,7 +5319,7 @@
     "subtitle": "Brightspot Foodpark by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
-    "year": "Finished, 2024",
+    "year": "Finished, 2023",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/brightspot-foodpark/01.webp",
@@ -5338,7 +5338,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2023"
       }
     ],
     "layoutRows": [
@@ -6147,7 +6147,7 @@
     "subtitle": "Dickies FW25 by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
-    "year": "Finished, 2025",
+    "year": "Finished, 2024",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/dickies-fw25/01.webp",
@@ -6166,7 +6166,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2025"
+        "value": "Finished, 2024"
       }
     ],
     "layoutRows": [
@@ -6327,7 +6327,7 @@
     "subtitle": "Dickies Photobox by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
-    "year": "Finished, 2024",
+    "year": "Finished, 2025",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/dickies-photobox/01.webp",
@@ -6346,7 +6346,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2024"
+        "value": "Finished, 2025"
       }
     ],
     "layoutRows": [
@@ -7211,7 +7211,7 @@
     "subtitle": "SAUCONY SS26 by HAF WERKS",
     "projectType": "Installation",
     "category": "Installation",
-    "year": "Finished, 2026",
+    "year": "Finished, 2025",
     "location": "Jakarta",
     "status": "Completed",
     "coverImageUrl": "/images/projects/saucony-ss26/01.webp",
@@ -7230,7 +7230,7 @@
       },
       {
         "label": "Status",
-        "value": "Finished, 2026"
+        "value": "Finished, 2025"
       }
     ],
     "layoutRows": [
@@ -7686,9 +7686,9 @@
     "subtitle": "Besarati Slowbar by HAF WERKS",
     "projectType": "Architecture",
     "category": "Architecture",
-    "year": "Conceptual, 2025",
+    "year": "Conceptual, 2024",
     "location": "Jakarta",
-    "status": "Conceptual, 2025",
+    "status": "Conceptual, 2024",
     "coverImageUrl": "/images/projects/besarati-slowbar/01.webp",
     "specs": [
       {
@@ -7705,7 +7705,7 @@
       },
       {
         "label": "Status",
-        "value": "Conceptual, 2025"
+        "value": "Conceptual, 2024"
       }
     ],
     "layoutRows": [
@@ -7939,7 +7939,7 @@
     "projectType": "Installation",
     "category": "Installation",
     "year": "Finished, 2024",
-    "location": "\u2026",
+    "location": "…",
     "status": "Finished, 2024",
     "coverImageUrl": "/images/projects/guess/01.webp",
     "specs": [
@@ -7953,7 +7953,7 @@
       },
       {
         "label": "Location",
-        "value": "\u2026"
+        "value": "…"
       },
       {
         "label": "Status",
@@ -9168,9 +9168,9 @@
       "Hospitality Design",
       "Spatial Design"
     ],
-    "year": "Finished, 2025",
+    "year": "Finished, 2026",
     "location": "Jakarta",
-    "status": "Completed, 2025",
+    "status": "Completed, 2026",
     "coverImageUrl": "/images/projects/haf242-kultura.webp",
     "specs": [
       {
@@ -9187,7 +9187,7 @@
       },
       {
         "label": "Status",
-        "value": "Completed, 2025"
+        "value": "Completed, 2026"
       }
     ],
     "layoutRows": [
@@ -9485,7 +9485,7 @@
       "Spatial Design"
     ],
     "year": "Finished, 2026",
-    "location": "Fairgrounds SCBD, Jakarta Selatan",
+    "location": "Jakarta Selatan",
     "status": "Completed, 2026",
     "coverImageUrl": "/images/projects/haf235-nasgero-scbd.webp",
     "specs": [
@@ -9499,7 +9499,7 @@
       },
       {
         "label": "Location",
-        "value": "Fairgrounds SCBD, Jakarta Selatan"
+        "value": "Jakarta Selatan"
       },
       {
         "label": "Status",
@@ -10370,15 +10370,22 @@
         "id": "row-12",
         "sectionHeight": "100vh",
         "sizingMode": "cover",
-        "gap": "0px",
-        "justifyContent": "center",
+        "gap": "30px",
+        "justifyContent": "flex-end",
         "columns": [
+          {
+            "video": "/images/projects/rd-apartment/video-stop-motion-5.mp4",
+            "widthPercent": 48,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
           {
             "image": "/images/projects/rd-apartment/22.webp",
             "widthPercent": 35,
             "fit": "cover",
             "aspectRatio": "2 / 3",
-            "verticalAlign": "center"
+            "verticalAlign": "flex-start"
           }
         ]
       }
@@ -10443,17 +10450,17 @@
         "justifyContent": "flex-start",
         "columns": [
           {
-            "video": "/images/projects/brightspot-2025/video-walkthrough.mp4",
-            "widthPercent": 32,
-            "fit": "cover",
-            "aspectRatio": "1126 / 1518",
-            "verticalAlign": "flex-start"
-          },
-          {
             "image": "/images/projects/brightspot-2025/02.webp",
             "widthPercent": 55,
             "fit": "cover",
             "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "video": "/images/projects/brightspot-2025/video-render.mp4",
+            "widthPercent": 35,
+            "fit": "cover",
+            "aspectRatio": "1308 / 734",
             "verticalAlign": "flex-start"
           }
         ]
@@ -10486,22 +10493,6 @@
         "sectionHeight": "100vh",
         "sizingMode": "cover",
         "gap": "0px",
-        "justifyContent": "flex-start",
-        "columns": [
-          {
-            "video": "/images/projects/brightspot-2025/video-render.mp4",
-            "widthPercent": 65,
-            "fit": "cover",
-            "aspectRatio": "1308 / 734",
-            "verticalAlign": "flex-end"
-          }
-        ]
-      },
-      {
-        "id": "row-04",
-        "sectionHeight": "100vh",
-        "sizingMode": "cover",
-        "gap": "30px",
         "justifyContent": "space-between",
         "columns": [
           {

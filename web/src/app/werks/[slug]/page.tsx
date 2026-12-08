@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = study.title;
   const description =
     study.subtitle ||
-    `${study.title} (${study.projectType || study.category || 'Architecture & Object'}) — HAF WERKS`;
+    `${study.title} (${study.projectType || study.category || 'Architecture & Object'}) — HAFWERKS`;
 
   return {
     title,

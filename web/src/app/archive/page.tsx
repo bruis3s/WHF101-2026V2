@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Archive',
-  description: 'HAF WERKS — Archive. Coming Soon.',
+  description: 'HAFWERKS — Archive. Coming Soon.',
 };
 
 export default function ArchivePage() {

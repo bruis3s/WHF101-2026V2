@@ -39,14 +39,14 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://hafwerks.com'),
   title: {
-    default: 'HAF WERKS — Explorative Architecture, Objects and Spatial Design Practice',
-    template: '%s — HAF WERKS',
+    default: 'HAFWERKS — Explorative Architecture, Objects and Spatial Design Practice',
+    template: 'HAFWERKS — %s',
   },
   description: 'an Explorative Architecture, Objects and Spatial Design Practice.',
   openGraph: {
     type: 'website',
     locale: 'en',
-    title: 'HAF WERKS — Explorative Architecture, Objects and Spatial Design Practice',
+    title: 'HAFWERKS — Explorative Architecture, Objects and Spatial Design Practice',
     description: 'an Explorative Architecture, Objects and Spatial Design Practice.',
   },
 };

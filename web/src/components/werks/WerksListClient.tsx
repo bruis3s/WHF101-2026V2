@@ -146,6 +146,32 @@ export function WerksListClient({ items }: WerksListClientProps) {
     }
   };
 
+  const handleRowMouseEnter = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    spec: HoverSpec
+  ) => {
+    const row = e.currentTarget;
+    const imgContainer = row.querySelector<HTMLElement>('.listRowHoverImage');
+    if (!imgContainer) return;
+
+    const bulkY = 180;
+    const rowRect = row.getBoundingClientRect();
+    const rowCenterY = rowRect.top + rowRect.height / 2;
+    const imgHeight = imgContainer.offsetHeight || spec.width * 0.75;
+
+    const header = row
+      .closest('.listView')
+      ?.querySelector<HTMLElement>('.listHeader');
+    const minTop = (header ? header.getBoundingClientRect().bottom : 70) + 12;
+    const maxTop = Math.max(minTop, window.innerHeight - 12 - imgHeight);
+
+    const desiredTop = rowCenterY + spec.y + bulkY - imgHeight / 2;
+    const clampedTop = Math.min(Math.max(desiredTop, minTop), maxTop);
+    const clampedY = clampedTop + imgHeight / 2 - rowCenterY - bulkY;
+
+    row.style.setProperty('--hover-y', `${clampedY}px`);
+  };
+
   const filteredItems = useMemo(() => {
     let result = items;
     if (sortKey) {
@@ -275,6 +301,7 @@ export function WerksListClient({ items }: WerksListClientProps) {
                 href={`/werks/${item.slug}`}
                 className={`listRow ${isMuted ? 'rowMuted' : ''}`}
                 aria-label={`${item.title}, ${item.category}, ${item.year}`}
+                onMouseEnter={(e) => handleRowMouseEnter(e, spec)}
                 style={
                   {
                     '--hover-x': `${spec.x}px`,

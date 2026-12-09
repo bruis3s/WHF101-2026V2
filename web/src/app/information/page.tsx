@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: 'Information',
   description:
     'H A F WERKS is an Explorative Architecture, Objects and Spatial Design Practice, established in 2020.',
+  alternates: {
+    canonical: '/information',
+  },
 };
 
 export default function InformationPage() {

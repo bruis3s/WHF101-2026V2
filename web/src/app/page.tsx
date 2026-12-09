@@ -1,4 +1,11 @@
+import type { Metadata } from 'next';
 import { getInformation } from '@/lib/data';
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/',
+  },
+};
 
 export default function HomePage() {
   const info = getInformation();

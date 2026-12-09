@@ -31,13 +31,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const description =
     study.subtitle ||
     `${study.title} (${study.projectType || study.category || 'Architecture & Object'}) — HAFWERKS`;
+  const canonicalUrl = `https://hafwerks.com/werks/${study.slug}`;
 
   return {
     title,
     description,
+    alternates: {
+      canonical: canonicalUrl,
+    },
     openGraph: {
       title,
       description,
+      url: canonicalUrl,
       type: 'article',
       images: study.coverImageUrl ? [{ url: study.coverImageUrl }] : undefined,
     },
@@ -78,8 +83,33 @@ export default async function CaseStudyPage({ params }: PageProps) {
     rowCounts.slice(0, i).reduce((sum, count) => sum + count, 0)
   );
 
+  const projectJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    name: study.title,
+    description:
+      study.subtitle ||
+      `${study.title} — ${study.projectType || study.category || 'Architecture & Spatial Design'} by HAF WERKS`,
+    url: `https://hafwerks.com/werks/${study.slug}`,
+    image: study.coverImageUrl || allImages[0]?.src,
+    dateCreated: study.year,
+    genre: study.projectType || study.category,
+    locationCreated: study.location
+      ? { '@type': 'Place', name: study.location }
+      : undefined,
+    creator: {
+      '@type': 'Organization',
+      name: 'HAF WERKS',
+      url: 'https://hafwerks.com',
+    },
+  };
+
   return (
     <main className={`caseStudyPage page-${slug}`} data-page="case-study" data-slug={slug}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }}
+      />
       <h1 className="visuallyHidden">{study.title} — HAF WERKS</h1>
 
       <SpecList

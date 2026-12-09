@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Werks — List',
   description:
     'an Explorative Architecture, Objects and Spatial Design Practice. Werks list directory.',
+  alternates: {
+    canonical: '/werks/list',
+  },
 };
 
 export default function WerksListPage() {

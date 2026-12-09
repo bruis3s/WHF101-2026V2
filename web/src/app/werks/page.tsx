@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Werks',
   description:
     'an Explorative Architecture, Objects and Spatial Design Practice. Werks overview.',
+  alternates: {
+    canonical: '/werks',
+  },
 };
 
 export default function WerksPage() {

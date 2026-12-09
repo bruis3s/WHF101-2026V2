@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Explore',
   description:
     'an Explorative Architecture, Objects and Spatial Design Practice. Free roam canvas.',
+  alternates: {
+    canonical: '/explore',
+  },
 };
 
 export default function ExplorePage() {

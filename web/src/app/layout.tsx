@@ -121,6 +121,37 @@ export default function RootLayout({
           name: person,
         })),
       },
+      {
+        '@type': 'SiteNavigationElement',
+        '@id': 'https://hafwerks.com/#navigation',
+        name: 'Main Navigation',
+        hasPart: [
+          {
+            '@type': 'WebPage',
+            name: 'Werks',
+            description: 'Selected architecture, spatial design, and object case studies by HAF WERKS.',
+            url: 'https://hafwerks.com/werks',
+          },
+          {
+            '@type': 'WebPage',
+            name: 'Werks — List',
+            description: 'Complete chronological directory of HAF WERKS projects and commissions.',
+            url: 'https://hafwerks.com/werks/list',
+          },
+          {
+            '@type': 'WebPage',
+            name: 'Explore',
+            description: 'Interactive free-roam visual canvas of HAF WERKS works and spatial studies.',
+            url: 'https://hafwerks.com/explore',
+          },
+          {
+            '@type': 'WebPage',
+            name: 'Information',
+            description: 'Studio profile, services, team, and contact details for HAF WERKS.',
+            url: 'https://hafwerks.com/information',
+          },
+        ],
+      },
     ],
   };
 

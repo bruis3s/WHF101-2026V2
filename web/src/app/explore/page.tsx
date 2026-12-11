@@ -6,9 +6,15 @@ import { ViewSwitcher } from '@/components/shell/ViewSwitcher';
 export const metadata: Metadata = {
   title: 'Explore',
   description:
-    'an Explorative Architecture, Objects and Spatial Design Practice. Free roam canvas.',
+    'Interactive free-roam visual canvas showcasing HAF WERKS spatial studies, objects, and installations.',
   alternates: {
     canonical: '/explore',
+  },
+  openGraph: {
+    title: 'Explore — HAF WERKS',
+    description:
+      'Interactive free-roam visual canvas showcasing HAF WERKS spatial studies, objects, and installations.',
+    url: 'https://hafwerks.com/explore',
   },
 };
 

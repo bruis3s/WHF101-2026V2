@@ -85,23 +85,50 @@ export default async function CaseStudyPage({ params }: PageProps) {
 
   const projectJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'CreativeWork',
-    name: study.title,
-    description:
-      study.subtitle ||
-      `${study.title} — ${study.projectType || study.category || 'Architecture & Spatial Design'} by HAF WERKS`,
-    url: `https://hafwerks.com/werks/${study.slug}`,
-    image: study.coverImageUrl || allImages[0]?.src,
-    dateCreated: study.year,
-    genre: study.projectType || study.category,
-    locationCreated: study.location
-      ? { '@type': 'Place', name: study.location }
-      : undefined,
-    creator: {
-      '@type': 'Organization',
-      name: 'HAF WERKS',
-      url: 'https://hafwerks.com',
-    },
+    '@graph': [
+      {
+        '@type': 'CreativeWork',
+        name: study.title,
+        description:
+          study.subtitle ||
+          `${study.title} — ${study.projectType || study.category || 'Architecture & Spatial Design'} by HAF WERKS`,
+        url: `https://hafwerks.com/werks/${study.slug}`,
+        image: study.coverImageUrl || allImages[0]?.src,
+        dateCreated: study.year,
+        genre: study.projectType || study.category,
+        locationCreated: study.location
+          ? { '@type': 'Place', name: study.location }
+          : undefined,
+        creator: {
+          '@type': 'Organization',
+          name: 'HAF WERKS',
+          url: 'https://hafwerks.com',
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: 'https://hafwerks.com',
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Werks',
+            item: 'https://hafwerks.com/werks',
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: study.title,
+            item: `https://hafwerks.com/werks/${study.slug}`,
+          },
+        ],
+      },
+    ],
   };
 
   return (

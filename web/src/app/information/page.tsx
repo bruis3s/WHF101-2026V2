@@ -4,9 +4,15 @@ import { getInformation } from '@/lib/data';
 export const metadata: Metadata = {
   title: 'Information',
   description:
-    'H A F WERKS is an Explorative Architecture, Objects and Spatial Design Practice, established in 2020.',
+    'About HAF WERKS: studio practice established in 2020, services, team, and contact details in Tangerang Selatan.',
   alternates: {
     canonical: '/information',
+  },
+  openGraph: {
+    title: 'Information — HAF WERKS',
+    description:
+      'About HAF WERKS: studio practice established in 2020, services, team, and contact details in Tangerang Selatan.',
+    url: 'https://hafwerks.com/information',
   },
 };
 

@@ -6,9 +6,15 @@ import { ViewSwitcher } from '@/components/shell/ViewSwitcher';
 export const metadata: Metadata = {
   title: 'Werks — List',
   description:
-    'an Explorative Architecture, Objects and Spatial Design Practice. Werks list directory.',
+    'Complete index and chronological directory of HAF WERKS architecture, interior, and object projects.',
   alternates: {
     canonical: '/werks/list',
+  },
+  openGraph: {
+    title: 'Werks — List — HAF WERKS',
+    description:
+      'Complete index and chronological directory of HAF WERKS architecture, interior, and object projects.',
+    url: 'https://hafwerks.com/werks/list',
   },
 };
 

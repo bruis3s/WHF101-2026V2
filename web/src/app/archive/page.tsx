@@ -2,9 +2,13 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Archive',
-  description: 'HAFWERKS — Archive. Coming Soon.',
+  description: 'HAF WERKS — Archive.',
   alternates: {
     canonical: '/archive',
+  },
+  robots: {
+    index: false,
+    follow: true,
   },
 };
 

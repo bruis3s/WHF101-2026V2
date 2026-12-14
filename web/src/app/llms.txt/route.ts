@@ -28,12 +28,12 @@ export function GET() {
     return `- [${title}](${BASE_URL}/werks/${slug}): ${meta}`;
   });
 
-  const content = `# HAF WERKS
+  const content = `# HAFWERKS
 
 > ${info.about.description}
 
 ## Studio Overview
-- **Practice**: HAF WERKS (HAFWERKS) — Explorative Architecture, Objects and Spatial Design Practice
+- **Practice**: HAFWERKS — Explorative Architecture, Objects and Spatial Design Practice
 - **Established**: 2020
 - **Location**: ${info.studio.location}, ${info.studio.country}
 - **Services**: ${info.services.join(', ')}

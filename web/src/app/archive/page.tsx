@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Archive',
-  description: 'HAF WERKS — Archive.',
+  description: 'HAFWERKS — Archive.',
   alternates: {
     canonical: '/archive',
   },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function ArchivePage() {
   return (
     <main className="archivePage" data-page="archive">
-      <h1 className="visuallyHidden">Archive — HAF WERKS</h1>
+      <h1 className="visuallyHidden">Archive — HAFWERKS</h1>
       <div className="archiveCenterContainer">
         <span className="archiveComingSoonBadge">Coming Soon</span>
       </div>

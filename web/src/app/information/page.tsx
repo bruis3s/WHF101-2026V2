@@ -4,14 +4,14 @@ import { getInformation } from '@/lib/data';
 export const metadata: Metadata = {
   title: 'Information',
   description:
-    'About HAF WERKS: studio practice established in 2020, services, team, and contact details in Tangerang Selatan.',
+    'About HAFWERKS: studio practice established in 2020, services, team, and contact details in Tangerang Selatan.',
   alternates: {
     canonical: '/information',
   },
   openGraph: {
-    title: 'Information — HAF WERKS',
+    title: 'Information — HAFWERKS',
     description:
-      'About HAF WERKS: studio practice established in 2020, services, team, and contact details in Tangerang Selatan.',
+      'About HAFWERKS: studio practice established in 2020, services, team, and contact details in Tangerang Selatan.',
     url: 'https://hafwerks.com/information',
   },
 };
@@ -21,7 +21,7 @@ export default function InformationPage() {
 
   return (
     <main className="infoPage" data-page="information">
-      <h1 className="visuallyHidden">Information — HAF WERKS</h1>
+      <h1 className="visuallyHidden">Information — HAFWERKS</h1>
 
       {/* ── Desktop Layout (Matches information.html identically) ── */}
       <div className="infoDesktop">

@@ -6,14 +6,14 @@ import { ViewSwitcher } from '@/components/shell/ViewSwitcher';
 export const metadata: Metadata = {
   title: 'Werks — List',
   description:
-    'Complete index and chronological directory of HAF WERKS architecture, interior, and object projects.',
+    'Complete index and chronological directory of HAFWERKS architecture, interior, and object projects.',
   alternates: {
     canonical: '/werks/list',
   },
   openGraph: {
-    title: 'Werks — List — HAF WERKS',
+    title: 'Werks — List — HAFWERKS',
     description:
-      'Complete index and chronological directory of HAF WERKS architecture, interior, and object projects.',
+      'Complete index and chronological directory of HAFWERKS architecture, interior, and object projects.',
     url: 'https://hafwerks.com/werks/list',
   },
 };
@@ -23,7 +23,7 @@ export default function WerksListPage() {
 
   return (
     <main className="listPage" data-page="werks-list">
-      <h1 className="visuallyHidden">Werks List — HAF WERKS</h1>
+      <h1 className="visuallyHidden">Werks List — HAFWERKS</h1>
       <WerksListClient items={items} />
       <ViewSwitcher activeView="list" />
     </main>

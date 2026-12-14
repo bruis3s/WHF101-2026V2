@@ -13,7 +13,7 @@ export default function HomePage() {
   return (
     <main className="homePage" data-page="home">
       <h1 className="visuallyHidden">
-        HAF WERKS — Explorative Architecture, Objects and Spatial Design Practice
+        HAFWERKS — Explorative Architecture, Objects and Spatial Design Practice
       </h1>
 
       {/* Spacer pushes content to bottom */}

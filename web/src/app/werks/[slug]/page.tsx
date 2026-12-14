@@ -91,7 +91,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         name: study.title,
         description:
           study.subtitle ||
-          `${study.title} — ${study.projectType || study.category || 'Architecture & Spatial Design'} by HAF WERKS`,
+          `${study.title} — ${study.projectType || study.category || 'Architecture & Spatial Design'} by HAFWERKS`,
         url: `https://hafwerks.com/werks/${study.slug}`,
         image: study.coverImageUrl || allImages[0]?.src,
         dateCreated: study.year,
@@ -101,7 +101,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
           : undefined,
         creator: {
           '@type': 'Organization',
-          name: 'HAF WERKS',
+          name: 'HAFWERKS',
           url: 'https://hafwerks.com',
         },
       },
@@ -137,7 +137,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }}
       />
-      <h1 className="visuallyHidden">{study.title} — HAF WERKS</h1>
+      <h1 className="visuallyHidden">{study.title} — HAFWERKS</h1>
 
       <SpecList
         specs={study.specs}

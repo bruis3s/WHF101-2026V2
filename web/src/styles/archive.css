@@ -201,6 +201,22 @@
   color: var(--color-text);
 }
 
+/* iPad / Tablet typography */
+@media (min-width: 810px) and (max-width: 1199.98px),
+  (min-width: 810px) and (max-width: 1380px) and (hover: none),
+  (min-width: 810px) and (max-width: 1380px) and (pointer: coarse) {
+  .archiveSectionLabel,
+  .archiveFilterButton,
+  .archiveItemTitle,
+  .archiveItemYear,
+  .archiveItemMaterial,
+  .archiveItemProject,
+  .archiveEmptyState,
+  .archiveComingSoonBadge {
+    font-size: var(--font-size-mobile);
+  }
+}
+
 /* Mobile */
 @media (max-width: 809.98px) {
   .archiveTitleBar {

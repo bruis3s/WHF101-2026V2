@@ -602,9 +602,9 @@ body:has(.lightboxOverlay) .specList {
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
-   MOBILE BREAKPOINT (< 810px)
+   MOBILE & IPAD PORTRAIT BREAKPOINT
    ══════════════════════════════════════════════════════════════════════════ */
-@media (max-width: 809.98px) {
+@media (max-width: 809.98px), (min-width: 810px) and (max-width: 1199.98px) and (orientation: portrait) {
 
   /* Show brand logo on mobile header (matching mobile prototype) */
   body:has([data-page="case-study"]) .logoFixed {
@@ -1349,5 +1349,83 @@ body:has(.lightboxOverlay) .specList {
 
   .rowImageTextContainer {
     width: 100% !important;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   IPAD PORTRAIT REFINEMENTS (810px..1199.98px portrait)
+   ══════════════════════════════════════════════════════════════════════════ */
+@media (min-width: 810px) and (max-width: 1199.98px) and (orientation: portrait) {
+  .page-saucony-aw25 .interactiveModularRow .modularArena {
+    width: 408.1px !important;
+    height: 306.6px !important;
+  }
+
+  .page-saucony-aw25 .interactiveModularRow .modularPiece {
+    left: calc(var(--base-x) * 0.7px) !important;
+    top: calc(var(--base-y) * 0.7px) !important;
+    width: calc(var(--base-w) * 0.7px) !important;
+    height: calc(var(--base-h) * 0.7px) !important;
+  }
+
+  .page-saucony-aw25 #row-02 .editorialCol,
+  .page-saucony-aw25 #row-02 .imageWrapper {
+    max-width: 560px !important;
+  }
+
+  .page-saucony-aw25 #row-05 .rowImageTextContainer .editorialCol:nth-child(1) {
+    height: auto !important;
+  }
+
+  .page-saucony-aw25 #row-05 .rowImageTextContainer .editorialCol:nth-child(1) .imageWrapper {
+    height: auto !important;
+    aspect-ratio: 2 / 3 !important;
+  }
+
+  .page-saucony-aw25 #row-05 .rowImageTextContainer .editorialCol:nth-child(2) {
+    width: 38% !important;
+    flex: 0 0 38% !important;
+    max-width: 38% !important;
+    height: auto !important;
+  }
+
+  .page-saucony-aw25 #row-05 .rowImageTextContainer .editorialCol:nth-child(2) .imageWrapper {
+    height: auto !important;
+    aspect-ratio: 2 / 3 !important;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   IPAD LANDSCAPE REFINEMENTS
+   ══════════════════════════════════════════════════════════════════════════ */
+@media (min-width: 810px) and (max-width: 1199.98px) and (orientation: landscape),
+  (min-width: 810px) and (max-width: 1380px) and (orientation: landscape) and (hover: none),
+  (min-width: 810px) and (max-width: 1380px) and (orientation: landscape) and (pointer: coarse) {
+  .specRow {
+    width: 340px;
+    font-size: var(--font-size-mobile);
+  }
+
+  .modularArena {
+    width: 495.55px;
+    height: 372.3px;
+  }
+
+  .modularPiece {
+    left: calc(var(--base-x) * 0.85px);
+    top: calc(var(--base-y) * 0.85px);
+    width: calc(var(--base-w) * 0.85px);
+    height: calc(var(--base-h) * 0.85px);
+  }
+
+  .lightboxStage {
+    padding: 56px 56px 40px 56px;
+  }
+
+  .lightboxCounter,
+  .lightboxClose,
+  .lightboxNavBtn,
+  .lightboxCaption {
+    font-size: var(--font-size-mobile);
   }
 }

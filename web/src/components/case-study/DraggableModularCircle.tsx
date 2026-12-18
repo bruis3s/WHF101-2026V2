@@ -119,7 +119,9 @@ export function DraggableModularCircle({ headline }: DraggableModularCircleProps
 
   useEffect(() => {
     const updateSpread = () => {
-      setSpreadDist(window.innerWidth <= 810 ? 70 : 170);
+      setSpreadDist(
+        window.innerWidth <= 809.98 ? 70 : window.innerWidth <= 1199.98 ? 110 : 170
+      );
     };
     updateSpread();
     window.addEventListener('resize', updateSpread);

@@ -48,8 +48,12 @@ export function WorkCard({ item, priority = false }: WorkCardProps) {
         className="cardLink"
         style={{ width: item.width || '45%' }}
         aria-label={ariaDescription}
-        onPointerEnter={() => setIsHovered(true)}
-        onPointerLeave={() => setIsHovered(false)}
+        onPointerEnter={(e) => {
+          if (e.pointerType === 'mouse') setIsHovered(true);
+        }}
+        onPointerLeave={(e) => {
+          if (e.pointerType === 'mouse') setIsHovered(false);
+        }}
         onFocus={() => setIsHovered(true)}
         onBlur={() => setIsHovered(false)}
       >

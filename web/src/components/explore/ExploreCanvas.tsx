@@ -57,12 +57,12 @@ export function ExploreCanvas({ layout }: ExploreCanvasProps) {
 
   // Scale calculations for the 2 discrete states
   const getNormalScale = useCallback((vw: number) => {
-    return vw < 810 ? 0.85 : 1.0;
+    return vw < 810 ? 0.85 : vw < 1200 ? 0.9 : 1.0;
   }, []);
 
   const getHighScale = useCallback((vw: number) => {
     // Balanced high-altitude view so cards remain clearly visible, tactile, and not tiny
-    return vw < 810 ? 0.38 : 0.42;
+    return vw < 810 ? 0.38 : vw < 1200 ? 0.4 : 0.42;
   }, []);
 
   // Spatial frustum check: which cards intersect screen viewport (with generous buffer)

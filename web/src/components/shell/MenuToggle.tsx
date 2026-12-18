@@ -18,6 +18,8 @@ function ArrowSvg({ className }: { className?: string }) {
 }
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
+const VERTICAL_MENU_QUERY =
+  '(max-width: 1199.98px), (max-width: 1380px) and (hover: none), (max-width: 1380px) and (pointer: coarse)';
 
 export function MenuToggle() {
   const pathname = usePathname();
@@ -27,7 +29,7 @@ export function MenuToggle() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [werksOpen, setWerksOpen] = useState(false);
   const [prevPathname, setPrevPathname] = useState(pathname);
-  const [isMobile, setIsMobile] = useState(false);
+  const [useVerticalMenu, setUseVerticalMenu] = useState(false);
 
   const containerRef = useRef<HTMLElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -47,11 +49,11 @@ export function MenuToggle() {
   }
 
   useEffect(() => {
-    const mql = window.matchMedia('(max-width: 809.98px)');
-    const updateMobile = () => setIsMobile(mql.matches);
-    updateMobile();
-    mql.addEventListener('change', updateMobile);
-    return () => mql.removeEventListener('change', updateMobile);
+    const mql = window.matchMedia(VERTICAL_MENU_QUERY);
+    const updateVerticalMenu = () => setUseVerticalMenu(mql.matches);
+    updateVerticalMenu();
+    mql.addEventListener('change', updateVerticalMenu);
+    return () => mql.removeEventListener('change', updateVerticalMenu);
   }, []);
 
   useEffect(() => {
@@ -69,7 +71,7 @@ export function MenuToggle() {
         ),
       ];
 
-      if (isMobile) {
+      if (useVerticalMenu) {
         for (const el of desktopButtons) {
           el.style.width = '';
         }
@@ -107,7 +109,7 @@ export function MenuToggle() {
       cancelled = true;
       window.removeEventListener('resize', updateDimensions);
     };
-  }, [isHome, werksOpen, isMobile, menuOpen]);
+  }, [isHome, werksOpen, useVerticalMenu, menuOpen]);
 
   const handleLinkClick = () => {
     setMenuOpen(false);
@@ -155,8 +157,11 @@ export function MenuToggle() {
   };
 
   const getItemAnimation = (item: 'home' | 'werks' | 'archive' | 'information') => {
-    if (!isMobile) {
-      return {};
+    if (!useVerticalMenu) {
+      return {
+        animate: { x: 0 },
+        transition: { duration: 0 },
+      };
     }
     const index = getIndex(item);
     const reverseIndex = totalItems - 1 - index;
@@ -184,8 +189,11 @@ export function MenuToggle() {
         id="mainMenu"
         aria-label="Main Navigation"
         animate={
-          isMobile
-            ? undefined
+          useVerticalMenu
+            ? {
+                width: 'auto',
+                height: 'auto',
+              }
             : {
                 width: targetWidth,
                 height: targetHeight,
@@ -194,7 +202,7 @@ export function MenuToggle() {
         initial={false}
         transition={slideTransition}
         style={{
-          overflow: isMobile ? 'visible' : 'hidden',
+          overflow: useVerticalMenu ? 'visible' : 'hidden',
           whiteSpace: 'nowrap',
         }}
       >

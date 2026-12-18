@@ -150,6 +150,14 @@ export function WerksListClient({ items }: WerksListClientProps) {
     e: React.MouseEvent<HTMLAnchorElement>,
     spec: HoverSpec
   ) => {
+    if (
+      typeof window !== 'undefined' &&
+      window.matchMedia(
+        '(max-width: 1199.98px), (max-width: 1380px) and (hover: none), (max-width: 1380px) and (pointer: coarse)'
+      ).matches
+    ) {
+      return;
+    }
     const row = e.currentTarget;
     const imgContainer = row.querySelector<HTMLElement>('.listRowHoverImage');
     if (!imgContainer) return;

@@ -127,7 +127,7 @@ button {
   color: var(--color-white);
 }
 
-@media (max-width: 809.98px) {
+@media (max-width: 1199.98px), (max-width: 1380px) and (hover: none), (max-width: 1380px) and (pointer: coarse) {
   body {
     font-size: var(--font-size-mobile);
   }

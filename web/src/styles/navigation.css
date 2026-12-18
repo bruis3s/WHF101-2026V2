@@ -162,17 +162,12 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
-   MOBILE BREAKPOINT (<= 809.98px) — MATCHES mobile-nav.html PROTOTYPE
+   MOBILE & IPAD VERTICAL MENU BREAKPOINT — MATCHES mobile-nav.html PROTOTYPE
    ══════════════════════════════════════════════════════════════════════════ */
-@media (max-width: 809.98px) {
+@media (max-width: 1199.98px), (max-width: 1380px) and (hover: none), (max-width: 1380px) and (pointer: coarse) {
   .logoFixed {
     top: 0;
     left: 0;
-  }
-
-  body:has([data-page="case-study"]) .logoFixed,
-  body:has([data-page="information"]) .logoFixed {
-    display: block !important;
   }
 
   .menuFixed {
@@ -266,8 +261,16 @@
   .logoDot {
     font-size: var(--font-size-mobile);
   }
+}
 
-  /* Reversed navigation colors on mobile Information page (matches information-mobile.html identically) */
+/* Mobile + iPad Portrait: show logo on Information & Case Study + dark menu on Information */
+@media (max-width: 809.98px), (min-width: 810px) and (max-width: 1199.98px) and (orientation: portrait) {
+  body:has([data-page="case-study"]) .logoFixed,
+  body:has([data-page="information"]) .logoFixed {
+    display: block !important;
+  }
+
+  /* Reversed navigation colors on mobile/iPad-portrait Information page (matches information-mobile.html identically) */
   body:has([data-page="information"]) .menuFixed .navButton,
   body:has([data-page="information"]) .menuFixed .menuToggleButton,
   body:has([data-page="information"]) .menuFixed .werksAccordionToggle,

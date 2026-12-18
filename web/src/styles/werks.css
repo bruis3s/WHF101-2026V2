@@ -442,6 +442,152 @@
   }
 }
 
+/* ── iPad / Tablet Layout (810px..1199.98px + touch iPad Pro 12.9/13) ── */
+@media (min-width: 810px) and (max-width: 1199.98px),
+  (min-width: 810px) and (max-width: 1380px) and (hover: none),
+  (min-width: 810px) and (max-width: 1380px) and (pointer: coarse) {
+  .bottomBar {
+    display: none !important;
+  }
+
+  /* Werks Grid: preserve desktop editorial rows, show mobile-style always-visible caption below image */
+  .worksContainer {
+    padding: 0 0 40px 0;
+  }
+
+  .workRow {
+    padding: 0 0 64px 0;
+  }
+
+  .cardLink {
+    overflow: visible;
+    gap: 10px;
+    background-color: var(--color-white);
+    padding: 0;
+  }
+
+  .captionOverlay {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    transform: none !important;
+    pointer-events: auto;
+    gap: 5px;
+    width: 100%;
+    max-width: 100%;
+    z-index: 1;
+    overflow: visible;
+    transition: none;
+    padding: 0;
+  }
+
+  .captionInner {
+    align-items: flex-start !important;
+    width: 100% !important;
+    max-width: 100%;
+    gap: 5px;
+    transform: none !important;
+  }
+
+  .captionLine {
+    height: auto;
+    min-height: 16px;
+    max-width: 100%;
+    padding: 0;
+    background-color: var(--color-white);
+    white-space: normal;
+    transform: none !important;
+  }
+
+  .captionDesktopOnly {
+    display: none !important;
+  }
+
+  .captionMobileOnly {
+    display: inline-flex !important;
+  }
+
+  .captionTitle {
+    font-size: var(--font-size-mobile);
+    line-height: 18px;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .captionMeta {
+    font-size: var(--font-size-mobile);
+    line-height: 18px;
+    color: #888888;
+    opacity: 1;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  /* Werks List: refined 5-column sortable table, crisp #121212 text, no hover thumbnails */
+  .listPage {
+    padding: 0 0 40px 0;
+  }
+
+  .listHeader {
+    padding: 44px 10px 10px 10px;
+    gap: 10px;
+  }
+
+  .headerButton {
+    font-size: var(--font-size-mobile);
+    min-height: 28px;
+  }
+
+  .listRow {
+    gap: 10px;
+    padding: 9px 10px;
+  }
+
+  .colId {
+    width: 10%;
+    min-width: 76px;
+  }
+
+  .colTitle {
+    width: 31%;
+    min-width: 0;
+  }
+
+  .colType {
+    width: 16%;
+    min-width: 104px;
+  }
+
+  .colLocation {
+    width: 26%;
+    min-width: 0;
+  }
+
+  .colYear {
+    flex: 1 1 0;
+    min-width: 52px;
+  }
+
+  .cellBox {
+    height: auto;
+    min-height: 18px;
+  }
+
+  .cellBox span {
+    font-size: var(--font-size-mobile);
+    line-height: 18px;
+    color: var(--color-text);
+  }
+
+  .listRow:active .cellBox span {
+    opacity: 0.5;
+  }
+
+  .listRowHoverImage {
+    display: none !important;
+  }
+}
+
 /* ── Mobile Layout ── */
 @media (max-width: 809.98px) {
   .worksContainer {

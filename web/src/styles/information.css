@@ -285,8 +285,8 @@
   display: none;
 }
 
-/* ── Mobile Layout (@media (max-width: 809.98px)) ── */
-@media (max-width: 809.98px) {
+/* ── Mobile & iPad Portrait Layout ── */
+@media (max-width: 809.98px), (min-width: 810px) and (max-width: 1199.98px) and (orientation: portrait) {
 
   /* Ensure logo is shown on mobile Information page (matching information-mobile.html) */
   body:has([data-page="information"]) .logoFixed {
@@ -448,5 +448,99 @@
     flex-shrink: 0;
     width: 100%;
     box-sizing: border-box;
+  }
+}
+
+/* ── iPad Portrait Refinements ── */
+@media (min-width: 810px) and (max-width: 1199.98px) and (orientation: portrait) {
+  .infoMobile {
+    padding: 48px 0 100px 0;
+    gap: 72px;
+  }
+
+  .infoMobileAboutText {
+    max-width: 680px;
+    line-height: 20px;
+  }
+
+  .infoMobileLabel {
+    width: 120px;
+  }
+
+  .infoMobilePeopleStudioGroup {
+    gap: 72px;
+  }
+}
+
+/* ── iPad Landscape Layout ── */
+@media (min-width: 810px) and (max-width: 1199.98px) and (orientation: landscape),
+  (min-width: 810px) and (max-width: 1380px) and (orientation: landscape) and (hover: none),
+  (min-width: 810px) and (max-width: 1380px) and (orientation: landscape) and (pointer: coarse) {
+  .infoPage {
+    padding: 0 0 60px 0;
+  }
+
+  .infoTop,
+  .infoPeopleStudioGroup {
+    gap: 48px;
+  }
+
+  .infoRow,
+  .infoCol23Wrapper,
+  .infoContactRow {
+    gap: 48px;
+  }
+
+  .infoCol1 {
+    width: 120px;
+  }
+
+  .infoCol2,
+  .infoCol2Services,
+  .infoCol2Contact,
+  .infoStudioSpacer {
+    width: 96px;
+  }
+
+  .infoCol2Services {
+    padding: 0 0 58px 0;
+  }
+
+  .infoCol23Wrapper {
+    flex: 1 1 0;
+    width: auto;
+    max-width: calc(100% - 120px - 48px - 96px);
+  }
+
+  .infoCol2Offset {
+    padding-left: 144px;
+  }
+
+  .infoPeopleBlock {
+    width: auto;
+    max-width: 440px;
+  }
+
+  .infoBottom {
+    padding-left: 168px;
+  }
+
+  .infoSpacer {
+    min-height: 60px;
+  }
+
+  .infoAboutText,
+  .infoServiceItem,
+  .infoPeopleText,
+  .whiteBlock,
+  .contactPrefix,
+  .contactLink {
+    font-size: var(--font-size-mobile);
+    letter-spacing: 0.48px;
+    line-height: 19px;
+  }
+
+  .infoAboutText {
+    line-height: 20px;
   }
 }

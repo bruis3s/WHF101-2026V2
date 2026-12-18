@@ -222,8 +222,8 @@
   transition: none !important;
 }
 
-/* ── Mobile Responsive Adaptations (< 810px) ── */
-@media (max-width: 809.98px) {
+/* ── Mobile & iPad Responsive Adaptations ── */
+@media (max-width: 1199.98px), (max-width: 1380px) and (hover: none), (max-width: 1380px) and (pointer: coarse) {
   .exploreCard .captionLine {
     height: 16px !important;
     padding: 0 4px !important;

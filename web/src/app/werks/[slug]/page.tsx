@@ -67,6 +67,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
           .filter((col) => Boolean(col.image || col.video))
           .map((col) => ({
             src: (col.video || col.image) as string,
+            hoverSrc: col.hoverImage,
             alt: col.caption || `${study.title} photo`,
             caption: col.caption,
             aspectRatio: col.aspectRatio,

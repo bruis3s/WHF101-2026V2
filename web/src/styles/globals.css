@@ -92,15 +92,35 @@ body {
   overflow-x: clip;
 }
 
-/* Texture Overlay: Noise texture repeating every 43px, fixed, pointer-events none */
+/* Texture Overlay: Edge-aligned dot grid (~43px cadence), fixed, pointer-events none */
 .texture-overlay {
+  --dot-cols: 32;
   position: fixed;
   inset: var(--margin);
-  background-image: url('/images/texture.png');
+  background-image: radial-gradient(circle at 1px 1px, rgba(18, 18, 18, 0.75) 0.75px, transparent 0.75px);
   background-repeat: repeat;
-  background-size: 43px 43px;
+  background-position: 0 0;
+  background-size: calc((100% - 2px) / var(--dot-cols)) 43px;
   pointer-events: none;
   z-index: 0;
+}
+
+@media (min-width: 1600px) {
+  .texture-overlay {
+    --dot-cols: 44;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .texture-overlay {
+    --dot-cols: 20;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .texture-overlay {
+    --dot-cols: 9;
+  }
 }
 
 /* Texture Wrapper */

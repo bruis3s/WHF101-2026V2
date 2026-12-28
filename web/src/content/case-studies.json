@@ -648,7 +648,7 @@
     "year": "Conceptual, 2023",
     "location": "Jakarta",
     "status": "Conceptual, 2023",
-    "coverImageUrl": "/images/projects/yesterday-backyard/01.webp",
+    "coverImageUrl": "/images/projects/yesterday-backyard/facade-01.webp",
     "specs": [
       {
         "label": "Project",
@@ -676,7 +676,8 @@
         "justifyContent": "flex-end",
         "columns": [
           {
-            "image": "/images/projects/yesterday-backyard/01.webp",
+            "image": "/images/projects/yesterday-backyard/facade-01.webp",
+            "hoverImage": "/images/projects/yesterday-backyard/facade-01-hover.webp",
             "widthPercent": 60,
             "fit": "cover",
             "priority": true,
@@ -684,6 +685,89 @@
           }
         ],
         "verticalAlign": "flex-start"
+      },
+      {
+        "id": "row-facade-01",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "space-between",
+        "columns": [
+          {
+            "image": "/images/projects/yesterday-backyard/facade-02.webp",
+            "hoverImage": "/images/projects/yesterday-backyard/facade-02-hover.webp",
+            "widthPercent": 45,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-end"
+          },
+          {
+            "image": "/images/projects/yesterday-backyard/facade-03.webp",
+            "hoverImage": "/images/projects/yesterday-backyard/facade-03-hover.webp",
+            "widthPercent": 45,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-facade-02",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-end",
+        "columns": [
+          {
+            "image": "/images/projects/yesterday-backyard/facade-04.webp",
+            "hoverImage": "/images/projects/yesterday-backyard/facade-04-hover.webp",
+            "widthPercent": 60,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-facade-03",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "30px",
+        "justifyContent": "space-between",
+        "columns": [
+          {
+            "image": "/images/projects/yesterday-backyard/facade-05.webp",
+            "hoverImage": "/images/projects/yesterday-backyard/facade-05-hover.webp",
+            "widthPercent": 45,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-end"
+          },
+          {
+            "image": "/images/projects/yesterday-backyard/facade-06.webp",
+            "hoverImage": "/images/projects/yesterday-backyard/facade-06-hover.webp",
+            "widthPercent": 45,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-00",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-end",
+        "columns": [
+          {
+            "image": "/images/projects/yesterday-backyard/01.webp",
+            "widthPercent": 60,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
       },
       {
         "id": "row-01",

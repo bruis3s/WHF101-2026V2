@@ -74,7 +74,9 @@ const THUMBNAILS: Record<string, string> = {
   'yesterday-backyard': '/images/thumbnails/list/yesterday-backyard.webp',
   'zodiac': '/images/thumbnails/list/zodiac.webp',
   'haf242-kultura': '/images/thumbnails/list/haf242-kultura.webp',
+  'haf241-todak-bandung': '/images/thumbnails/list/haf241-todak-bandung.webp',
   'haf235-nasgero-scbd': '/images/thumbnails/list/haf235-nasgero-scbd.webp',
+  'saucony-x-baked': '/images/thumbnails/list/saucony-x-baked.webp',
   'rd-apartment': '/images/thumbnails/list/rd-apartment.webp',
   'brightspot-2025': '/images/thumbnails/list/brightspot-2025.webp',
 };
@@ -121,7 +123,9 @@ const HOVER_SPECS: Record<string, HoverSpec> = {
   'brightspot-agora-2026': { width: 500, x: 257.68, y: -390.93 },
   'sosco-dinner-gathering-ss27': { width: 500, x: 117.68, y: -380.93 },
   'haf242-kultura': { width: 500, x: 140.0, y: -350.0 },
+  'haf241-todak-bandung': { width: 500, x: 140.0, y: -350.0 },
   'haf235-nasgero-scbd': { width: 500, x: -100.0, y: -320.0 },
+  'saucony-x-baked': { width: 500, x: 140.0, y: -300.0 },
 };
 
 // Framer animation spec: Spring, Time-based, 0.4s duration, 0.2 bounce, 0 delay

@@ -65,6 +65,18 @@
     "gap": "10px",
     "items": [
       {
+        "title": "Todak Bandung",
+        "category": "Interior",
+        "year": "Completed, 2026",
+        "width": "45.0%",
+        "aspectRatio": 1.778,
+        "imgUrl": "/images/projects/haf241-todak-bandung.webp",
+        "slug": "haf241-todak-bandung",
+        "code": "HAF_241",
+        "location": "Bandung",
+        "status": "Completed, 2026"
+      },
+      {
         "title": "SAUCONY SS26",
         "category": "Installation",
         "year": "Finished, 2025",
@@ -73,17 +85,6 @@
         "imgUrl": "/images/projects/saucony-ss26.webp",
         "slug": "saucony-ss26",
         "code": "HAF_353",
-        "location": "Jakarta"
-      },
-      {
-        "title": "Brightspot 2025",
-        "category": "Installation",
-        "year": "Finished, 2025",
-        "width": "45.0%",
-        "aspectRatio": 1.5,
-        "imgUrl": "/images/projects/brightspot-2025.webp",
-        "slug": "brightspot-2025",
-        "code": "HAF_351",
         "location": "Jakarta"
       }
     ]
@@ -94,6 +95,17 @@
     "gap": "0px",
     "items": [
       {
+        "title": "Brightspot 2025",
+        "category": "Installation",
+        "year": "Finished, 2025",
+        "width": "45.0%",
+        "aspectRatio": 1.5,
+        "imgUrl": "/images/projects/brightspot-2025.webp",
+        "slug": "brightspot-2025",
+        "code": "HAF_351",
+        "location": "Jakarta"
+      },
+      {
         "title": "180SPM AEON BSD",
         "category": "Interior",
         "year": "Completed, 2025",
@@ -103,7 +115,14 @@
         "slug": "180spm-aeon-bsd",
         "code": "HAF_224",
         "location": "BSD, Tangerang"
-      },
+      }
+    ]
+  },
+  {
+    "rowIndex": 5,
+    "justify": "flex-end",
+    "gap": "10px",
+    "items": [
       {
         "title": "The Goods Diner",
         "category": "Interior",
@@ -114,14 +133,7 @@
         "slug": "the-goods-diner",
         "code": "HAF_223",
         "location": "Jakarta"
-      }
-    ]
-  },
-  {
-    "rowIndex": 5,
-    "justify": "flex-end",
-    "gap": "10px",
-    "items": [
+      },
       {
         "title": "Saucony X JD.ID",
         "category": "Installation",
@@ -132,6 +144,25 @@
         "slug": "saucony-x-jd-id",
         "code": "HAF_347",
         "location": "Jakarta"
+      }
+    ]
+  },
+  {
+    "rowIndex": 6,
+    "justify": "flex-start",
+    "gap": "10px",
+    "items": [
+      {
+        "title": "Saucony x Baked",
+        "category": "Installation",
+        "year": "Completed, 2025",
+        "width": "45.0%",
+        "aspectRatio": 1.5,
+        "imgUrl": "/images/projects/saucony-x-baked.webp",
+        "slug": "saucony-x-baked",
+        "code": "HAF_348",
+        "location": "Jakarta",
+        "status": "Completed, 2025"
       },
       {
         "title": "NORDA - Seek - Grand Indonesia",
@@ -147,9 +178,9 @@
     ]
   },
   {
-    "rowIndex": 6,
-    "justify": "flex-start",
-    "gap": "10px",
+    "rowIndex": 7,
+    "justify": "space-between",
+    "gap": "0px",
     "items": [
       {
         "title": "NORDA - Seek - Plaza Senayan",
@@ -176,9 +207,9 @@
     ]
   },
   {
-    "rowIndex": 7,
-    "justify": "space-between",
-    "gap": "0px",
+    "rowIndex": 8,
+    "justify": "flex-end",
+    "gap": "10px",
     "items": [
       {
         "title": "Real Heavy",
@@ -205,9 +236,9 @@
     ]
   },
   {
-    "rowIndex": 8,
-    "justify": "flex-end",
-    "gap": "10px",
+    "rowIndex": 9,
+    "justify": "space-between",
+    "gap": "0px",
     "items": [
       {
         "title": "Demie Bakmie BLOK M",
@@ -234,7 +265,7 @@
     ]
   },
   {
-    "rowIndex": 9,
+    "rowIndex": 10,
     "justify": "flex-start",
     "gap": "10px",
     "items": [
@@ -263,7 +294,7 @@
     ]
   },
   {
-    "rowIndex": 10,
+    "rowIndex": 11,
     "justify": "space-between",
     "gap": "0px",
     "items": [
@@ -292,7 +323,7 @@
     ]
   },
   {
-    "rowIndex": 11,
+    "rowIndex": 12,
     "justify": "flex-end",
     "gap": "10px",
     "items": [
@@ -321,7 +352,7 @@
     ]
   },
   {
-    "rowIndex": 12,
+    "rowIndex": 13,
     "justify": "flex-start",
     "gap": "10px",
     "items": [
@@ -350,7 +381,7 @@
     ]
   },
   {
-    "rowIndex": 13,
+    "rowIndex": 14,
     "justify": "space-between",
     "gap": "0px",
     "items": [
@@ -379,7 +410,7 @@
     ]
   },
   {
-    "rowIndex": 14,
+    "rowIndex": 15,
     "justify": "flex-end",
     "gap": "10px",
     "items": [
@@ -408,7 +439,7 @@
     ]
   },
   {
-    "rowIndex": 15,
+    "rowIndex": 16,
     "justify": "flex-start",
     "gap": "10px",
     "items": [
@@ -437,7 +468,7 @@
     ]
   },
   {
-    "rowIndex": 16,
+    "rowIndex": 17,
     "justify": "space-between",
     "gap": "0px",
     "items": [
@@ -466,7 +497,7 @@
     ]
   },
   {
-    "rowIndex": 17,
+    "rowIndex": 18,
     "justify": "flex-end",
     "gap": "10px",
     "items": [
@@ -495,7 +526,7 @@
     ]
   },
   {
-    "rowIndex": 18,
+    "rowIndex": 19,
     "justify": "flex-start",
     "gap": "10px",
     "items": [
@@ -524,7 +555,7 @@
     ]
   },
   {
-    "rowIndex": 19,
+    "rowIndex": 20,
     "justify": "space-between",
     "gap": "0px",
     "items": [
@@ -553,7 +584,7 @@
     ]
   },
   {
-    "rowIndex": 20,
+    "rowIndex": 21,
     "justify": "flex-end",
     "gap": "10px",
     "items": [
@@ -582,7 +613,7 @@
     ]
   },
   {
-    "rowIndex": 21,
+    "rowIndex": 22,
     "justify": "flex-start",
     "gap": "10px",
     "items": [

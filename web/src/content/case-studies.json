@@ -10642,5 +10642,513 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "haf241-todak-bandung",
+    "code": "HAF_241",
+    "title": "Todak Bandung",
+    "subtitle": "Flagship retail interior combining exposed brickwork, laminated glass display towers, brushed stainless steel fixtures, and custom audio-visual hardware.",
+    "projectType": "Interior",
+    "category": "Interior",
+    "year": "Finished, 2026",
+    "location": "Bandung",
+    "status": "Completed, 2026",
+    "coverImageUrl": "/images/projects/haf241-todak-bandung/01.webp",
+    "specs": [
+      {
+        "label": "Project",
+        "value": "Todak Bandung"
+      },
+      {
+        "label": "Type",
+        "value": "Interior"
+      },
+      {
+        "label": "Location",
+        "value": "Bandung"
+      },
+      {
+        "label": "Status",
+        "value": "Completed, 2026"
+      }
+    ],
+    "layoutRows": [
+      {
+        "id": "row-hero",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "center",
+        "verticalAlign": "center",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/01.webp",
+            "widthPercent": 100,
+            "fit": "cover",
+            "priority": true,
+            "aspectRatio": "16 / 9"
+          }
+        ]
+      },
+      {
+        "id": "row-01",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/02.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/video-01.mp4",
+            "video": "/images/projects/haf241-todak-bandung/video-01.mp4",
+            "widthPercent": 50,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-02",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/video-02.mp4",
+            "video": "/images/projects/haf241-todak-bandung/video-02.mp4",
+            "widthPercent": 50,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/03.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-03",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/04.webp",
+            "widthPercent": 28,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/05.webp",
+            "widthPercent": 20,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-04",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/06.webp",
+            "widthPercent": 55,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-05",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/09.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/video-04.mp4",
+            "video": "/images/projects/haf241-todak-bandung/video-04.mp4",
+            "widthPercent": 50,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-06",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/10.webp",
+            "widthPercent": 20,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/video-03.mp4",
+            "video": "/images/projects/haf241-todak-bandung/video-03.mp4",
+            "widthPercent": 28,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-07",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/07.webp",
+            "widthPercent": 28,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/08.webp",
+            "widthPercent": 20,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-08",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/11.webp",
+            "widthPercent": 50,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/12.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-09",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/13.webp",
+            "widthPercent": 28,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "saucony-x-baked",
+    "code": "HAF_348",
+    "title": "Saucony x Baked",
+    "subtitle": "Spatial retail installation featuring interlocking stainless steel grid armatures, natural dried foliage, and technical elevation studies.",
+    "projectType": "Installation",
+    "category": "Installation",
+    "year": "Finished, 2025",
+    "location": "Jakarta",
+    "status": "Completed, 2025",
+    "coverImageUrl": "/images/projects/saucony-x-baked/01.webp",
+    "specs": [
+      {
+        "label": "Project",
+        "value": "Saucony x Baked"
+      },
+      {
+        "label": "Type",
+        "value": "Installation"
+      },
+      {
+        "label": "Location",
+        "value": "Jakarta"
+      },
+      {
+        "label": "Status",
+        "value": "Completed, 2025"
+      }
+    ],
+    "layoutRows": [
+      {
+        "id": "row-hero",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "center",
+        "verticalAlign": "center",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/01.webp",
+            "widthPercent": 100,
+            "fit": "cover",
+            "priority": true,
+            "aspectRatio": "3 / 2"
+          }
+        ]
+      },
+      {
+        "id": "row-01",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/video-01.mp4",
+            "video": "/images/projects/saucony-x-baked/video-01.mp4",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/02.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-02",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/03.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/04.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-03",
+        "sectionHeight": "100vh",
+        "sizingMode": "contain",
+        "gap": "0px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/drawing-01.webp",
+            "widthPercent": 55,
+            "fit": "contain",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-04",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/05.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/06.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-05",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/video-02.mp4",
+            "video": "/images/projects/saucony-x-baked/video-02.mp4",
+            "widthPercent": 45,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/07.webp",
+            "widthPercent": 38,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-06",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/08.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/09.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-07",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/10.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/11.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-08",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/12.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/saucony-x-baked/13.webp",
+            "widthPercent": 42,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-09",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "0px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/saucony-x-baked/14.webp",
+            "widthPercent": 55,
+            "fit": "cover",
+            "aspectRatio": "3 / 2",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      }
+    ]
   }
 ]

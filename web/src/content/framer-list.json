@@ -176,6 +176,14 @@
     "slug": "haf235-nasgero-scbd"
   },
   {
+    "code": "HAF_241",
+    "title": "Todak Bandung",
+    "category": "Interior",
+    "location": "Bandung",
+    "year": "2026",
+    "slug": "haf241-todak-bandung"
+  },
+  {
     "code": "HAF_242",
     "title": "Kultura",
     "category": "Interior",
@@ -278,6 +286,14 @@
     "location": "Jakarta Selatan",
     "year": "2025",
     "slug": "saucony-x-jd-id"
+  },
+  {
+    "code": "HAF_348",
+    "title": "Saucony x Baked",
+    "category": "Installation",
+    "location": "Jakarta",
+    "year": "2025",
+    "slug": "saucony-x-baked"
   },
   {
     "code": "HAF_349",

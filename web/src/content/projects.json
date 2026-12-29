@@ -502,5 +502,29 @@
     "coverImageUrl": "/images/projects/besarati-slowbar.webp",
     "aspectRatio": 1.778,
     "widthPercent": 30
+  },
+  {
+    "code": "HAF_241",
+    "title": "Todak Bandung",
+    "category": "Interior",
+    "location": "Bandung",
+    "year": "Finished, 2026",
+    "status": "Completed, 2026",
+    "slug": "haf241-todak-bandung",
+    "coverImageUrl": "/images/projects/haf241-todak-bandung.webp",
+    "aspectRatio": 1.778,
+    "widthPercent": 45
+  },
+  {
+    "code": "HAF_348",
+    "title": "Saucony x Baked",
+    "category": "Installation",
+    "location": "Jakarta",
+    "year": "Finished, 2025",
+    "status": "Completed, 2025",
+    "slug": "saucony-x-baked",
+    "coverImageUrl": "/images/projects/saucony-x-baked.webp",
+    "aspectRatio": 1.5,
+    "widthPercent": 45
   }
 ]

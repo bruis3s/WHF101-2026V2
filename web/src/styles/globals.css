@@ -97,10 +97,10 @@ body {
   --dot-cols: 32;
   position: fixed;
   inset: var(--margin);
-  background-image: radial-gradient(circle at 1px 1px, rgba(18, 18, 18, 0.75) 0.75px, transparent 0.75px);
+  background-image: radial-gradient(circle at 1.3px 1.3px, #121212 1.2px, transparent 1.3px);
   background-repeat: repeat;
   background-position: 0 0;
-  background-size: calc((100% - 2px) / var(--dot-cols)) 43px;
+  background-size: calc((100% - 2.6px) / var(--dot-cols)) 43px;
   pointer-events: none;
   z-index: 0;
 }
@@ -147,7 +147,9 @@ button {
   color: var(--color-white);
 }
 
-@media (max-width: 1199.98px), (max-width: 1380px) and (hover: none), (max-width: 1380px) and (pointer: coarse) {
+@media (max-width: 1199.98px),
+(max-width: 1380px) and (hover: none),
+(max-width: 1380px) and (pointer: coarse) {
   body {
     font-size: var(--font-size-mobile);
   }
@@ -164,4 +166,3 @@ button {
   white-space: nowrap;
   border: 0;
 }
-

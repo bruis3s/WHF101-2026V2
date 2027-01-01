@@ -10700,17 +10700,16 @@
         "columns": [
           {
             "image": "/images/projects/haf241-todak-bandung/02.webp",
-            "widthPercent": 25,
+            "widthPercent": 28,
             "fit": "cover",
             "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/haf241-todak-bandung/video-01.mp4",
-            "video": "/images/projects/haf241-todak-bandung/video-01.mp4",
-            "widthPercent": 50,
+            "image": "/images/projects/haf241-todak-bandung/14.webp",
+            "widthPercent": 20,
             "fit": "cover",
-            "aspectRatio": "16 / 9",
+            "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           }
         ]
@@ -10724,16 +10723,15 @@
         "verticalAlign": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/haf241-todak-bandung/video-02.mp4",
-            "video": "/images/projects/haf241-todak-bandung/video-02.mp4",
-            "widthPercent": 50,
+            "image": "/images/projects/haf241-todak-bandung/15.webp",
+            "widthPercent": 28,
             "fit": "cover",
-            "aspectRatio": "16 / 9",
+            "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           },
           {
             "image": "/images/projects/haf241-todak-bandung/03.webp",
-            "widthPercent": 25,
+            "widthPercent": 20,
             "fit": "cover",
             "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
@@ -10749,14 +10747,14 @@
         "verticalAlign": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/haf241-todak-bandung/04.webp",
+            "image": "/images/projects/haf241-todak-bandung/16.webp",
             "widthPercent": 28,
             "fit": "cover",
             "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/haf241-todak-bandung/05.webp",
+            "image": "/images/projects/haf241-todak-bandung/04.webp",
             "widthPercent": 20,
             "fit": "cover",
             "aspectRatio": "9 / 16",
@@ -10790,18 +10788,17 @@
         "verticalAlign": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/haf241-todak-bandung/09.webp",
-            "widthPercent": 25,
+            "image": "/images/projects/haf241-todak-bandung/17.webp",
+            "widthPercent": 28,
             "fit": "cover",
             "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/haf241-todak-bandung/video-04.mp4",
-            "video": "/images/projects/haf241-todak-bandung/video-04.mp4",
-            "widthPercent": 50,
+            "image": "/images/projects/haf241-todak-bandung/09.webp",
+            "widthPercent": 20,
             "fit": "cover",
-            "aspectRatio": "16 / 9",
+            "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           }
         ]
@@ -10840,14 +10837,14 @@
         "verticalAlign": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/haf241-todak-bandung/07.webp",
+            "image": "/images/projects/haf241-todak-bandung/18.webp",
             "widthPercent": 28,
             "fit": "cover",
             "aspectRatio": "9 / 16",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/haf241-todak-bandung/08.webp",
+            "image": "/images/projects/haf241-todak-bandung/19.webp",
             "widthPercent": 20,
             "fit": "cover",
             "aspectRatio": "9 / 16",
@@ -10864,14 +10861,14 @@
         "verticalAlign": "flex-start",
         "columns": [
           {
-            "image": "/images/projects/haf241-todak-bandung/11.webp",
+            "image": "/images/projects/haf241-todak-bandung/20.webp",
             "widthPercent": 50,
             "fit": "cover",
             "aspectRatio": "16 / 9",
             "verticalAlign": "flex-start"
           },
           {
-            "image": "/images/projects/haf241-todak-bandung/12.webp",
+            "image": "/images/projects/haf241-todak-bandung/21.webp",
             "widthPercent": 25,
             "fit": "cover",
             "aspectRatio": "9 / 16",
@@ -10883,10 +10880,65 @@
         "id": "row-09",
         "sectionHeight": "100vh",
         "sizingMode": "cover",
-        "gap": "0px",
+        "gap": "15px",
         "justifyContent": "flex-end",
         "verticalAlign": "flex-start",
         "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/22.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/11.webp",
+            "widthPercent": 50,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-10",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-start",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/23.webp",
+            "widthPercent": 50,
+            "fit": "cover",
+            "aspectRatio": "16 / 9",
+            "verticalAlign": "flex-start"
+          },
+          {
+            "image": "/images/projects/haf241-todak-bandung/24.webp",
+            "widthPercent": 25,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          }
+        ]
+      },
+      {
+        "id": "row-11",
+        "sectionHeight": "100vh",
+        "sizingMode": "cover",
+        "gap": "15px",
+        "justifyContent": "flex-end",
+        "verticalAlign": "flex-start",
+        "columns": [
+          {
+            "image": "/images/projects/haf241-todak-bandung/25.webp",
+            "widthPercent": 20,
+            "fit": "cover",
+            "aspectRatio": "9 / 16",
+            "verticalAlign": "flex-start"
+          },
           {
             "image": "/images/projects/haf241-todak-bandung/13.webp",
             "widthPercent": 28,
